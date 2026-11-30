@@ -375,6 +375,16 @@ body.askon #askFab{display:none}
 @media(max-width:700px){.scl i,.srow>span,.rkb label,.secin span,.sce label{font-size:16px}#app .lnk{min-height:44px;display:inline-flex;align-items:center}.scn.ed select,.scn.ed input:not([type=checkbox]),#app select[data-sc]{min-height:44px}#app .scx{font-size:16px}#ask .askh span,#ask small,.asksug>small,.askmine>summary,.asktop summary span{font-size:16px}#ask summary{min-height:44px;display:flex;align-items:center;gap:6px}#ask .btn{min-height:44px}}
 @media(max-width:700px){#toast{left:16px;right:16px;transform:none;max-width:none;justify-content:space-between;font-size:16px}.scl span,.scl i,.scsh small,.extag{font-size:16px}}
 .f3g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:4px 0}@media(max-width:1100px){.f3g{grid-template-columns:1fr}}
+.t8{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:12px;margin:4px 0;background:var(--paper)}.t8h{display:grid;gap:2px}.t8h h3{margin:0;font-size:22px}
+.t8g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:1100px){.t8g{grid-template-columns:1fr}}
+.t8c{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:8px;align-content:start;min-width:0}.t8c.rec{border:2px solid var(--acc)}
+.t8ty{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.t8ty small{color:var(--sub);font-size:15px;font-weight:600}.t8t{font-size:21px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.t8cv{display:grid;gap:2px;background:var(--soft);border-radius:10px;padding:8px 10px}.t8cv small,.t8w small{color:var(--sub);font-size:14px;display:block}.t8cv b{font-size:18px;overflow-wrap:anywhere}
+.t8w{font-size:16px;line-height:1.5;overflow-wrap:anywhere}.t8f{font-size:15px;color:var(--warn);line-height:1.5;overflow-wrap:anywhere}.t8c .btn{justify-self:start;min-height:48px}
+.t8cov{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:6px 0}.t8lb{font-weight:700;font-size:17px;display:grid}.t8lb small{color:var(--sub);font-weight:500;font-size:14px}
+.t8in{display:grid;grid-template-columns:1fr 1fr;gap:8px}.t8in input{font-size:19px;font-weight:600;min-width:0}.t8ro{display:grid;gap:2px}.t8ro b{font-size:19px}@media(max-width:700px){.t8cov,.t8in{grid-template-columns:1fr}}
+.t8m{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:4px 0}.t8m summary{cursor:pointer;font-weight:700;font-size:17px;min-height:32px}.t8m ol{margin:8px 0 0;padding-left:22px;display:grid;gap:8px}.t8m li span{display:block;font-size:16px;line-height:1.5}.t8m li b{font-size:17px}.t8m li em{display:block;font-style:normal;color:var(--acc);font-size:15px;font-weight:600}
+.f3tt{display:grid;gap:2px}.f3tt em{font-style:normal;font-size:14px}.t8ex{font-size:16px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere}.t8ed{display:grid;gap:4px;margin:6px 0}.t8ed span{font-size:15px;color:var(--warn);font-weight:600}.t8ed input{font-size:19px;min-height:48px}.f3tt small{color:var(--sub);font-size:14px;font-weight:600}.f3fm{overflow-wrap:anywhere}
 .f3c{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:10px;align-content:start;background:var(--paper);min-width:0}.f3c.on{border:2px solid var(--acc)}
 .f3t{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.f3c h3{margin:0;font-size:24px}.f3q{font-size:19px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}.f3m{color:var(--sub);font-size:16px;line-height:1.6}
 .f3c .bar .btn{min-height:48px}.f3cap{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:8px;margin-top:8px}.f3ct{white-space:pre-wrap;font-size:17px;line-height:1.6;overflow-wrap:anywhere}
@@ -407,7 +417,7 @@ body.askon #askFab{display:none}
 <div id="login" hidden><form id="lgForm" class="lgbox"><h1 id="lgTitle">인스타그램 기획</h1><p id="lgSet" hidden>처음 시작합니다. 쓰실 이름과 비밀번호를 지금 정해 주세요. 이 사람이 관리자가 됩니다.</p><label id="lgNameL">이름<input id="lgName" autocomplete="username" required></label><label><span id="lgPwL">비밀번호</span><input id="lgPw" type="password" autocomplete="current-password" required></label><label id="lgPw2L" hidden>비밀번호 한 번 더<input id="lgPw2" type="password" autocomplete="new-password"></label><label class="lgkeep"><input type="checkbox" id="lgKeep"><span>이 기기에서 로그인 유지 (30일)</span></label><p class="lghint">체크하지 않으면 창을 닫을 때 로그아웃됩니다. 여럿이 쓰는 컴퓨터에서는 체크하지 마세요.</p><p id="lgErr" role="alert"></p><button class="btn pri" id="lgBtn">들어가기</button><button type="button" class="btn" id="lgMode">관리자로 들어가기</button></form></div>
 <div class="wrap"><div id="msg"></div><div id="toast"><span id="toastT"></span><button data-act="undo">되돌리기</button></div><div id="app"><div class="empty" style="margin-top:24px">불러오는 중입니다</div></div></div>
 <div class="mfoot"><button class="btn sm pdonly" data-tab="people">관리 화면</button><button class="btn sm" data-act="myPw">비밀번호 바꾸기</button><button class="btn sm" data-act="logout">나가기</button></div>
-<footer class="ver" id="ver" data-v="1130-1945">판 11/30 19:45</footer>
+<footer class="ver" id="ver" data-v="1130-2124">판 11/30 21:24</footer>
 <button id="askFab" data-act="askOpen">물어보기</button><div id="ask" hidden role="dialog" aria-label="물어보기"></div>
 
 <script>/*F3X-START*/
@@ -526,6 +536,101 @@ var FIELDS=['k','sec','shot','screen','line','sub','sfx','why','ex','mark','src'
 function clean(r){var o={};FIELDS.forEach(function(f){var v=r&&r[f]!=null?String(r[f]):'';if(f!=='mark'&&f!=='src'||v)o[f]=v});return o}
 return {echoes:echoes,cutW:cutW,CLAIM:CLAIM,JA:JA,JB:JB,JC:JC,CAP:CAP,TASTE_RE:TASTE_RE,MINE_RE:MINE_RE,REV_RE:REV_RE,NEG:NEG,taste:taste,tipShape:tipShape,PSY:PSY,NAMES:NAMES,KEY:KEY,DESC:DESC,NOTE:NOTE,SRC:SRC,isJuice:isJuice,label:label,skel:skel,juice:juice,tipCap:tipCap,chk:chk,isFact:isFact,clean:clean,FIELDS:FIELDS,BODY_RE:BODY_RE}})();
 /*F3X-END*/</script>
+<script>/*T8X-START*/
+/* 제목 고르기와 "보는 사람 마음". 화면과 상관없는 순수 함수만. 테스트(test/titles_test.mjs)가 이 덩어리를 그대로 읽는다.
+   자료(D)는 대본연구 17번 파일의 제목_후보.json 에서 스크립트로 옮긴다 (손으로 고치지 않는다). 제목은 저절로 바꾸지 않고, 사람이 고른다 */
+var T8X=(function(){
+/*T8D-START*/var D={"mind":[{"key":"stop","name":"멈춤·누름","ask":"모르는 것이 하나 보이고, 내 얘기 같거나 남들도 본다는 느낌이 드나요?"},{"key":"end","name":"끝까지 봄","ask":"제목이 던진 답이 영상 뒤쪽 장면에 있나요?"},{"key":"save","name":"저장","ask":"나중에 따라 할 쓸모(방법·목록·출처)가 있나요?"},{"key":"share","name":"공유","ask":"보내고 싶은 사람(같이 준비하는 친구, 짝꿍)이 떠오르나요?"},{"key":"comment","name":"댓글","ask":"보는 사람이 내 경험을 한 줄로 말하고 싶어지나요?"}],"types":[{"key":"buzz","name":"화제","mind":"남들 다 본다는데 나만 모를까 궁금해요","tpl":"커뮤니티에서 난리 난 〔주제〕","need":"직접 본 글이나 영상이 있을 때 써요","forms":["tip","info","rev"]},{"key":"rank","name":"순위","mind":"순위가 궁금해 끝까지 보고 저장해요","tpl":"〔주제〕 TOP 3","need":"영상에 셋이 나올 때, 내 순위면 ‘제가 뽑은’을 붙여요","forms":["tip","info","rev"]},{"key":"ask","name":"검증 질문","mind":"도는 말이 맞는지 답이 궁금해요","tpl":"〔주제〕, 진짜 〔도는 말〕일까?","need":"확인한 만큼 답할 때 써요, 쿠팡 날엔 빼요","forms":["tip","info","rev"]},{"key":"twist","name":"고백·반전","mind":"솔직한 부정 뒤가 궁금해요","tpl":"〔주제〕, 제 입엔 〔부정〕였는데…","need":"부정은 내 입맛으로, 뒤에 반전이 있을 때 써요","forms":["tip","rev"]},{"key":"num","name":"숫자·기간","mind":"개수·기간이 보이면 쓸모 있어 보여 저장해요","tpl":"〔주제〕, 〔숫자〕가지만 / 〔기간〕 해 보니","need":"숫자는 영상에 나오는 개수, 기간은 직접 채워요","forms":["tip","info","rev"]},{"key":"who","name":"대상 지목","mind":"내 얘기 같아 멈추고, 보낼 사람이 떠올라요","tpl":"〔대상〕이라면, 〔주제〕 이것부터","need":"끝에 보내기나 댓글을 부탁할 때 써요","forms":["tip","info","rev"]},{"key":"try","name":"따라 해 봄","mind":"남들 하는 걸 해 본 결과가 궁금해요","tpl":"다들 〔하는 것〕, 저도 해 봤어요","need":"‘다들’은 직접 본 글이 있을 때, 후기에 써요","forms":["rev"]},{"key":"story","name":"썰·이유","mind":"무슨 일이었는지 이야기가 궁금해요","tpl":"〔상황〕 했더니 생긴 일 / 〔○○〕한 이유","need":"그 일이나 이유가 영상에 나올 때 써요","forms":["rev"]}],"rules":[{"key":"hide","say":"제목·표지에 답(결과, 방법, 이유)을 쓰지 않아요","how":"제목만 읽고 답을 말할 수 있으면 아니에요"},{"key":"promise","say":"제목이 던진 것의 답이 영상에 나와요","how":"답이 나오는 장면 번호를 댈 수 있으면 맞아요"},{"key":"claim","say":"효능·결과 말은 물음표 문장에서만 써요","how":"‘좋다·효과·된다’가 단정문에 있으면 아니에요"},{"key":"coupang","say":"쿠팡 링크를 붙이는 날엔 효과를 묻는 제목을 안 써요","how":"그날 쓸 제목에 ‘효과’가 없으면 맞아요"},{"key":"proof","say":"화제·순위·숫자·기간은 근거가 있어요","how":"근거가 없으면 ‘확인 필요’나 채울 곳이 붙어 있어요"},{"key":"mytaste","say":"부정은 내 입맛·내 경험으로만 써요","how":"‘맛없죠?’처럼 보는 사람에게 묻는 부정이 있으면 아니에요"},{"key":"banned","say":"‘난임’은 쓰지 않아요 · ‘노산’은 PD와 정한 편에서만 써요","how":"제목과 표지에서 두 낱말을 찾아봐요"},{"key":"len_title","say":"편 제목은 30자 이하예요(띄어쓰기 포함)","how":"글자 수를 세요(채울 곳은 4자로 세요)"},{"key":"len_cover","say":"표지 글은 2줄, 줄마다 12자 이하예요","how":"줄 수와 글자 수를 세요"},{"key":"keyword","say":"주제 낱말이 제목이나 표지 첫 줄에 있어요","how":"낱말 하나로 무슨 영상인지 알 수 있으면 맞아요"},{"key":"split","say":"표지는 첫 장면 말을 되풀이하지 않아요","how":"표지 글과 첫 장면 자막이 같으면 아니에요"}],"generic":{"tip":[{"type":"twist","tpl":"〔주제〕, 처음엔 별로였는데","ex":"아침 산책, 처음엔 별로였는데","cover":["처음엔 별로","바꾸고 나니…"],"flag":"","pick":true,"why":"결과를 숨겨서 끝까지 보게 돼요"},{"type":"buzz","tpl":"커뮤니티에서 난리 난 〔주제〕","ex":"커뮤니티에서 난리 난 아침 산책 루틴","cover":["커뮤니티 난리 난","〔주제〕, 해 봄"],"flag":"확인 필요","pick":false,"why":"직접 본 글이나 영상이 있을 때만 써요"},{"type":"rank","tpl":"〔주제〕 TOP 3","ex":"임신 준비 음식 TOP 3","cover":["〔주제〕","TOP 3"],"flag":"확인 필요","pick":false,"why":"셋이 영상에 나오고 순위 근거가 있을 때 써요"},{"type":"ask","tpl":"〔주제〕, 진짜 효과 있을까?","ex":"커뮤니티 인기있는 삼신할매 스무디 진짜 효과 있을까?","cover":["〔주제〕","진짜 효과 있을까?"],"flag":"확인 필요 · 쿠팡 날 안 씀","pick":false,"why":"본 글이 있을 때만, 쿠팡 날엔 빼요"},{"type":"num","tpl":"〔주제〕, 이 〔숫자〕가지만 바꿨어요","ex":"아침 산책, 이 2가지만 바꿨어요","cover":["〔주제〕","이 〔숫자〕가지만 바꿈"],"flag":"","pick":false,"why":"바꾼 개수만큼 장면이 있을 때 써요"},{"type":"who","tpl":"〔주제〕, 작심삼일이었다면","ex":"아침 산책, 작심삼일이었다면","cover":["작심삼일이었다면","이렇게 해 보세요"],"flag":"","pick":false,"why":"같은 고민인 사람이 저장해요"}],"info":[{"type":"who","tpl":"〔대상〕이라면, 〔주제〕 이것부터","ex":"임신 준비 중이라면, 운동은 이것부터","cover":["〔대상〕이라면","이것부터 보세요"],"flag":"","pick":true,"why":"보낼 사람이 떠올라 공유하게 돼요"},{"type":"buzz","tpl":"커뮤니티에서 난리 난 〔주제〕","ex":"커뮤니티에서 난리 난 아침 산책 루틴","cover":["커뮤니티 난리 난","〔주제〕, 해 봄"],"flag":"확인 필요","pick":false,"why":"직접 본 글이나 영상이 있을 때만 써요"},{"type":"rank","tpl":"〔주제〕 TOP 3","ex":"임신 준비 음식 TOP 3","cover":["〔주제〕","TOP 3"],"flag":"확인 필요","pick":false,"why":"셋이 영상에 나오고 순위 근거가 있을 때 써요"},{"type":"ask","tpl":"〔주제〕, 진짜 효과 있을까?","ex":"커뮤니티 인기있는 삼신할매 스무디 진짜 효과 있을까?","cover":["〔주제〕","진짜 효과 있을까?"],"flag":"확인 필요 · 쿠팡 날 안 씀","pick":false,"why":"본 글이 있을 때만, 쿠팡 날엔 빼요"},{"type":"num","tpl":"〔주제〕, 찾아본 것만 〔숫자〕가지","ex":"임신 준비 검사, 찾아본 것만 2가지","cover":["〔주제〕","찾아본 것만"],"flag":"","pick":false,"why":"출처가 있어 저장하게 돼요"}],"rev":[{"type":"twist","tpl":"〔주제〕, 처음엔 귀찮았는데 계속하는 이유","ex":"아침 산책, 처음엔 귀찮았는데 계속하는 이유","cover":["처음엔 귀찮았는데","계속하는 이유"],"flag":"","pick":true,"why":"부정 뒤 반전이 궁금해 끝까지 봐요"},{"type":"buzz","tpl":"커뮤니티에서 난리 난 〔주제〕","ex":"커뮤니티에서 난리 난 아침 산책 루틴","cover":["커뮤니티 난리 난","〔주제〕, 해 봄"],"flag":"확인 필요","pick":false,"why":"직접 본 글이나 영상이 있을 때만 써요"},{"type":"rank","tpl":"〔주제〕 TOP 3","ex":"임신 준비 음식 TOP 3","cover":["〔주제〕","TOP 3"],"flag":"확인 필요","pick":false,"why":"셋이 영상에 나오고 순위 근거가 있을 때 써요"},{"type":"ask","tpl":"〔주제〕, 진짜 효과 있을까?","ex":"커뮤니티 인기있는 삼신할매 스무디 진짜 효과 있을까?","cover":["〔주제〕","진짜 효과 있을까?"],"flag":"확인 필요 · 쿠팡 날 안 씀","pick":false,"why":"본 글이 있을 때만, 쿠팡 날엔 빼요"},{"type":"num","tpl":"〔주제〕, 〔기간〕 해 보니","ex":"아침 산책, 〔기간〕 해 보니","cover":["〔기간〕 해 본","솔직 후기"],"flag":"","pick":false,"why":"해 본 기간을 채워 넣고 써요"},{"type":"try","tpl":"다들 하는 〔주제〕, 저도 해 봤어요","ex":"다들 하는 아침 산책, 저도 해 봤어요","cover":["다들 하는 그것","저도 해 봤어요"],"flag":"확인 필요","pick":false,"why":"‘다들’은 직접 본 글이 있을 때만 써요"},{"type":"story","tpl":"〔주제〕 하다가 생긴 일","ex":"아침 산책 하다가 생긴 일","cover":["〔주제〕 하다가","생긴 일"],"flag":"","pick":false,"why":"생긴 일이 영상에 나올 때 써요"}]},"juice":{"tip":[{"type":"twist","form":"tip","title":"삼신할매 주스, 제 입엔 별로였는데","cover":["꾸덕하던 그 주스","바꾸고 나니…"],"hide":"바꾼 뒤 맛과 바꾼 방법","answer":"꿀팁 4~6장면(방법) · 7장면(결과)","flag":"","pick":true,"why":"결과를 숨겨서 끝까지 보게 돼요"},{"type":"buzz","form":"tip","title":"커뮤니티에서 난리 난 삼신할매 주스, 저는 고쳐 마셔요","cover":["커뮤니티 난리 난 주스","저는 고쳐 마셔요"],"hide":"바꾼 방법과 결과","answer":"꿀팁 3~7장면","flag":"확인 필요","pick":false,"why":"직접 본 글이나 영상이 있을 때만 써요"},{"type":"ask","form":"tip","title":"꾸덕한 삼신할매 주스, 고칠 수 있을까?","cover":["꾸덕한 주스","고칠 수 있을까?"],"hide":"고칠 수 있는지와 방법","answer":"꿀팁 4~7장면","flag":"","pick":false,"why":"맛을 묻는 말이라 쿠팡 날에도 돼요"},{"type":"num","form":"tip","title":"삼신할매 주스, 딱 3가지만 바꿨어요","cover":["꾸덕한 주스","이 3가지만 바꿈"],"hide":"무엇을 바꿨는지","answer":"꿀팁 4·5·6장면","flag":"확인 필요","pick":false,"why":"실제로 바꾼 게 셋일 때만 써요"},{"type":"who","form":"tip","title":"삼신할매 주스, 꾸덕해서 포기했다면","cover":["꾸덕해서","포기했다면"],"hide":"덜 꾸덕하게 바꾸는 법","answer":"꿀팁 4~6장면","flag":"","pick":false,"why":"같은 불편을 겪은 사람이 저장해요"}],"info":[{"type":"ask","form":"info","title":"삼신할매 주스, 진짜 효과 있을까?","cover":["임신 준비 주스","진짜 효과 있을까?"],"hide":"확인한 범위(재료에 든 것까지)","answer":"정보 2장면(확인 범위) · 3~5장면(재료) · 6장면(못 찾은 것)","flag":"쿠팡 날 안 씀","pick":true,"why":"도는 말의 답이 궁금해 끝까지 봐요"},{"type":"buzz","form":"info","title":"커뮤니티 난리 난 삼신할매 주스, 진짜 효과 있을까?","cover":["커뮤니티 난리 난 주스","확인해 봤어요"],"hide":"확인한 범위(재료에 든 것까지)","answer":"정보 1~2장면 · 3~5장면 · 6장면","flag":"확인 필요 · 쿠팡 날 안 씀","pick":false,"why":"본 글이 있을 때만, 쿠팡 날엔 빼요"},{"type":"num","form":"info","title":"삼신할매 주스 재료 3가지, 뭐가 들었을까","cover":["재료 3가지","뭐가 들었을까"],"hide":"재료마다 든 것","answer":"정보 3·4·5장면","flag":"","pick":false,"why":"재료와 출처가 있어 저장하게 돼요"},{"type":"who","form":"info","title":"임신 준비 중이라면, 이 주스 재료부터","cover":["임신 준비 중이라면","이것부터 보세요"],"hide":"재료에 든 것과 확인 범위","answer":"정보 2~6장면","flag":"","pick":false,"why":"같이 준비하는 친구에게 보내게 돼요"}],"rev":[{"type":"twist","form":"rev","title":"첫 모금은 꾸덕했는데, 계속 마시는 이유","cover":["첫 모금은 꾸덕","그래도 마시는 이유"],"hide":"계속 마시는 이유","answer":"후기 3장면(첫 모금) · 7장면(이유)","flag":"","pick":true,"why":"부정 뒤 반전이 궁금해 끝까지 봐요"},{"type":"buzz","form":"rev","title":"커뮤니티에서 난리 난 삼신할매 주스, 직접 마셔 보니","cover":["커뮤니티 난리 난 주스","직접 마셔 보니"],"hide":"마셔 보며 느낀 점","answer":"후기 3~7장면","flag":"확인 필요","pick":false,"why":"직접 본 글이나 영상이 있을 때만 써요"},{"type":"ask","form":"rev","title":"삼신할매 주스, 계속 마시게 될까?","cover":["꾸덕한 그 주스","계속 마시게 될까?"],"hide":"계속 마시는지와 이유","answer":"후기 6~7장면","flag":"","pick":false,"why":"습관을 묻는 말이라 댓글이 달려요"},{"type":"num","form":"rev","title":"삼신할매 주스, 〔채울 곳: 기간〕 마셔 보니","cover":["〔기간〕 마셔 본","솔직 후기"],"hide":"느낀 점","answer":"후기 2장면(기간) · 4~7장면","flag":"","pick":false,"why":"마신 기간을 채워 넣고 써요"},{"type":"try","form":"rev","title":"다들 마시는 삼신할매 주스, 저도 마셔 봄","cover":["다들 마시는 그 주스","저도 마셔 봤어요"],"hide":"마셔 보니 어땠는지","answer":"후기 3~7장면","flag":"확인 필요","pick":false,"why":"‘다들’은 직접 본 글이 있을 때만 써요"}]}};/*T8D-END*/
+var FK={'꿀팁':'tip','재료 정보':'info','후기':'rev'},FN={tip:'꿀팁',info:'재료 정보',rev:'후기'};
+function cl(s){return String(s==null?'':s).replace(/\s+/g,' ').trim()}
+function type(k){return (D.types||[]).filter(function(t){return t.key===k})[0]||{key:k,name:'',mind:'',forms:[]}}
+function rule(k){return (D.rules||[]).filter(function(r){return r.key===k})[0]||{key:k,say:'',how:''}}
+/* 기준 글의 숫자 (예: "25자 이하" → 25). 없으면 n */
+function ruleN(k,n){var m=/(\d+)자/.exec(rule(k).say);return m?+m[1]:n}
+/* 글자 수: 〔채울 곳…〕은 4자로 센다 (17번 기준) */
+function len(s){return cl(s).replace(/〔[^〕]*〕/g,'0000').length}
+/* 〔주제〕에 넣을 말: 코너 이름(뒤의 꿀팁 · 후기 같은 말 · 괄호 뗌) → 짧은 편 제목(쉼표 앞) → 못 찾으면 '' */
+function topic(it){it=it||{};var c=cl(it.corner).replace(/\([^()]*\)/g,'').replace(/(꿀팁|후기|정보|정리|썰|리뷰|검증|브이로그|일상|개그|운동|코너)\s*$/,'').trim();
+  if(c&&len(c)<=12)return c;var t=cl(it.title),a=t.split(/[,，·?]/)[0].trim();if(a&&len(a)<=12)return a;return ''}
+/* 틀 채우기: 〔주제〕는 채울 수 있으면 채우고, 다른 〔○○〕는 〔채울 곳: ○○〕 */
+function fill(tpl,tp){return String(tpl||'').replace(/〔([^〕]*)〕/g,function(m,k){if(/^채울 곳/.test(k))return m;if(k==='주제')return tp||'〔채울 곳: 주제〕';return '〔채울 곳: '+k+'〕'})}
+
+/* 틀 후보의 표지 글 두 줄: 주제로 시작하면 주제 / 나머지, 아니면 쉼표에서 나눔 */
+function coverOf(title,tp){var t=cl(title),i=t.indexOf(', '),j=tp?t.indexOf(tp):-1,a=t,b='';
+  if(i>0){a=t.slice(0,i);b=t.slice(i+2)}else if(j>=0&&t.length>j+tp.length){a=t.slice(0,j+tp.length);b=t.slice(j+tp.length).trim()}return [a,b]}
+var PROOF={buzz:1,rank:1,try:1};
+/* 코너 틀 후보 (편에 넣어 둔 후보도, 주스 후보도 없을 때) */
+function generic(it){var tp=topic(it),o=[];['tip','info','rev'].forEach(function(f){(D.generic&&D.generic[f]||[]).forEach(function(g,i){var t=fill(g.tpl,tp);
+  o.push({type:g.type,form:f,title:t,cover:Array.isArray(g.cover)&&g.cover.length?g.cover.map(function(x){return fill(x,tp)}):coverOf(t,tp),hide:g.hide||'',answer:g.answer||'',flag:g.flag!=null?String(g.flag):g.type==='ask'?'쿠팡 날 안 씀':PROOF[g.type]?'확인 필요':'',pick:g.pick!=null?!!g.pick:i===0,why:g.why||'',ex:g.ex||'',gen:1})})});return o}
+function juice(){var o=[];['tip','info','rev'].forEach(function(f){(D.juice&&D.juice[f]||[]).forEach(function(c){o.push(c)})});return o}
+/* 후보 모으기: (가) 편에 넣어 둔 후보 (나) 주스 코너 (다) 코너 틀. o = {pre:[후보] 또는 null, juice:bool} */
+function pool(it,o){o=o||{};var l=Array.isArray(o.pre)&&o.pre.length?o.pre:o.juice?juice():generic(it);
+  return l.filter(function(c){return c&&cl(c.title)}).map(function(c){var r={};for(var p in c)r[p]=c[p];r.cover=(Array.isArray(c.cover)?c.cover:[]).concat(['','']).slice(0,2).map(cl);r.title=cl(c.title);r.flag=cl(c.flag);return r})}
+/* 보이는 순서 (지금 대본 형태가 있으면 그 형태 후보에서): ① 대표(그 형태에 전체 추천이 있으면 그것, 없으면 그 형태 첫째) ② 화제형 ③ 유형이 다른 하나 → 나머지(지금 형태 먼저).
+   대본이 아직 없는 편(형태 없음): 전체 추천 → 화제형 → 다른 유형. 지금 형태와 다른 후보에는 fl(어느 형태 대본용인지)을 단다. 추천 표시는 하나만 */
+function order(l,fk,juiceOn){l=l.slice();var same=function(c){return !fk||c.form===fk},S=l.filter(same);if(!S.length)S=l;
+  var np=function(c){return !/확인 필요/.test(c.flag||'')},rec=fk?(S.filter(np)[0]||l.filter(np)[0]||S[0]):(l.filter(function(c){return c.pick&&np(c)})[0]||l.filter(np)[0]||l[0]);if(!rec)return [];
+  var out=[rec],put=function(c){if(c&&out.indexOf(c)<0&&out.length<3)out.push(c)},not=function(c){return out.indexOf(c)<0};
+  put(S.filter(function(c){return c.type==='buzz'&&not(c)})[0]||l.filter(function(c){return c.type==='buzz'&&not(c)})[0]);
+  /* 셋째: 순위형 → 검증 질문형 (유형 틀 모양에 가까운 것 · 같은 형태 · 짧은 것 순) → 없으면 다른 유형 */
+  var fix=function(k){return String(type(k).tpl||'').replace(/〔[^〕]*〕/g,' ').split(/[\s,.?!…/]+/).filter(function(w){return w.length>=2})},
+    hits=function(c){return fix(c.type).filter(function(w){return c.title.indexOf(w)>=0}).length},
+    best=function(k){return l.filter(function(c){return c.type===k&&not(c)}).sort(function(a,b){return hits(b)-hits(a)||(same(b)?1:0)-(same(a)?1:0)||len(a.title)-len(b.title)})[0]};
+  if(out.length<3)put(best('rank')||best('ask'));
+  var ty=function(){return out.map(function(c){return c.type})};
+  [S,l].forEach(function(L){L.forEach(function(c){if(out.length<3&&ty().indexOf(c.type)<0)put(c)})});
+  [S,l].forEach(function(L){L.forEach(function(c){if(out.indexOf(c)<0)out.push(c)})});
+  var base=fk||rec.form;
+  return out.map(function(c,i){var r={};for(var p in c)r[p]=c[p];r.rec=i===0;r.tname=type(c.type).name;r.mind=type(c.type).mind;r.fl=c.form!==base?flabel(c.form,juiceOn):'';return r})}
+/* 표시를 사람이 읽을 말로: "쿠팡 날 안 씀" → 쓰는 조건으로 풀어서 */
+function flagTxt(f){return cl(f).split(/\s*·\s*/).filter(Boolean).map(function(x){return /쿠팡 날 안 씀/.test(x)?'쿠팡 링크 붙이는 날엔 쓰지 않아요':x}).join(' · ')}
+/* 화면에 보일 때만 〔채울 곳: 주제〕 → 〔주제〕 */
+function short(x){return String(x==null?'':x).replace(/〔채울 곳:\s*([^〕]*)〕/g,'〔$1〕')}
+/* 받침 있으면 "이에요", 없으면 "예요" */
+function yeyo(w){var c=String(w||'').slice(-1).charCodeAt(0)-0xAC00;return w+(c>=0&&c<11172&&c%28?'이에요':'예요')}
+/* 형태 보이는 이름 (주스가 아닌 코너의 재료 정보는 "정보") */
+function flabel(fk,juiceOn){var n=FN[fk]||'';return n==='재료 정보'&&!juiceOn?'정보':n}
+/* 편의 지금 형태 키 (세 형태로 고른 적 없으면 '') */
+function formKey(it,made){var f=cl(it&&it.form);return FK[f]||(made?'tip':'')}
+function cands(it,o){o=o||{};return order(pool(it,o),formKey(it,o.made),o.juice)}
+/* 세 형태 카드의 큰 글: 그 형태 후보 가운데 목록의 첫째 (자료가 형태마다 첫째 = 대표로 정리돼 있다) */
+function formRec(it,o,form){var fk=FK[form]||form,l=pool(it,o).filter(function(c){return c.form===fk});return l.filter(function(c){return !/확인 필요/.test(c.flag||'')})[0]||l[0]||null}
+/* "이 제목으로": 편 제목 · 표지 글 · 고른 유형. 처음 제목은 tBack 에 한 번만 보관 (여러 번 골라도 맨 처음으로 돌아감) */
+function pickDm(it,c,now){it=it||{};var dm={title:c.title,cover:c.cover.slice(0,2),tPick:{type:c.type,form:c.form||'',flag:c.flag||'',answer:c.answer||'',hide:c.hide||'',title:c.title,at:now||0}};
+  if(!it.tBack)dm.tBack={title:it.title||'',cover:Array.isArray(it.cover)?it.cover:null,tPick:it.tPick||null};return dm}
+function backDm(it){var b=it&&it.tBack;if(!b)return null;return {title:b.title||'',cover:Array.isArray(b.cover)?b.cover:['',''],tPick:b.tPick||null,tBack:null}}
+/* 세 형태 "이 대본으로 쓰기": 제목이 비어 있으면 그 카드의 추천 제목 · 표지 글을 넣는다. 제목이 있으면 아무것도 안 바꿈 */
+function onUse(it,c,now){if(!c||cl(it&&it.title))return {};return pickDm(it,c,now)}
+/* 제목 기준 점검 (알리기만): o = {title, cover:[,], type, flag, coupang, sub1} → [{k,t}] */
+var CLAIM_T=/좋(다|아요|습니다|대요)|효과(가)? ?(있|좋)|생긴다|생겨요|생깁니다|된다|돼요|됩니다|좋아져|좋아졌|나아져|나아졌|달라져요|달라졌/;
+var ASKNEG=/(맛없|별로|비리|비린|역하|싫)[^.!?]*?(죠|잖아요|지 않아요|지않아요|않나요|\?)/,MINE=/제 ?입|저는|저한텐|저한테|제가|내 입|제 기준/;
+function check(o){o=o||{};var r=[],t=cl(o.title),cv=(o.cover||[]).map(cl),all=[t].concat(cv).join('\n'),add=function(k,x){r.push({k:k,t:x})};
+  var nt=ruleN('len_title',30),nc=ruleN('len_cover',12);
+  if(len(t)>nt)add('len_title','편 제목이 '+len(t)+'자예요 · '+rule('len_title').say);
+  cv.forEach(function(l,i){if(len(l)>nc)add('len_cover','표지 '+(i+1)+'줄이 '+len(l)+'자예요 · '+rule('len_cover').say)});
+  var cs='';all.split(/(?<=[.!…])\s+|\n/).forEach(function(s){if(!cs&&s.indexOf('?')<0&&s.indexOf('？')<0&&CLAIM_T.test(s))cs=s.trim()});if(cs)add('claim','"'+cs+'" · '+rule('claim').say);
+  if(/난임/.test(all))add('banned','"난임"은 쓰지 않아요');
+  var ng='';all.split(/\n/).forEach(function(s){if(!ng&&ASKNEG.test(s)&&!MINE.test(s))ng=s.trim()});if(ng)add('mytaste','"'+ng+'" · '+rule('mytaste').say);
+  if(o.coupang&&o.type==='ask')add('coupang',rule('coupang').say);
+  if(o.form&&o.pform&&o.form!==o.pform)add('form',flabel(o.pform,o.juice)+' 대본용 제목이에요. 지금 대본은 '+yeyo(flabel(o.form,o.juice))+' · 세 형태로 써 보기에서 바꿀 수 있어요');
+  if(/확인 필요/.test(cl(o.flag)))add('proof','확인 필요 표시가 남은 제목이에요 · '+rule('proof').say);
+  var n=function(s){return cl(s).replace(/[\s.,!?…~·'"“”‘’/]/g,'')},s1=n(o.sub1),cj=n(cv.join(''));if(s1&&cj&&(cj===s1||cv.some(function(l){return n(l)&&n(l)===s1})))add('split',rule('split').say);
+  return r}
+/* 지킨 제목 기준 (점검의 "통과한 것"): 후보에서 고른 제목이면 rules[].say 그대로 + 숨긴 것·답하는 장면 한 줄, 손으로 적은 제목이면 부드러운 한 줄 */
+var PASSK=['len_title','len_cover','claim','mytaste','banned','split'];
+function pass(o){o=o||{};if(!cl(o.title))return [];if(!o.picked)return [{k:'hand',t:'제목이 던진 것의 답이 영상에 있는지 봐 주세요',soft:1}];
+  var bad=check(o).map(function(x){return x.k}),r=PASSK.filter(function(k){return bad.indexOf(k)<0&&rule(k).say}).map(function(k){return {k:k,t:rule(k).say}});
+  var h=cl(o.hide),a=cl(o.answer).replace(/(에서|에)$/,'');if(h||a)r.push({k:'answer',t:(h?'제목에서 숨긴 것: '+h:'')+(h&&a?' · ':'')+(a?'답은 '+a+'에서 해요':'')});return r}
+/* 보는 사람 마음 다섯 가지 + 이 편에서 알 수 있는 것 (o = {type, answer, endAsk}) */
+var ENDN={save:'저장',tag:'공유',comment:'댓글',file:'자료 받기',next:'팔로우'},ENDTO={save:'save',tag:'share',file:'save',comment:'comment',next:'end'};
+function mind(o){o=o||{};var ty=o.type?type(o.type):null,e=ENDTO[o.endAsk];
+  return (D.mind||[]).map(function(m){var note='';
+    if(m.key==='stop'&&ty&&ty.name)note='고른 제목: '+ty.name+' · '+ty.mind;
+    if(m.key==='end'&&cl(o.answer))note='답하는 장면: '+cl(o.answer);
+    if(e===m.key&&ENDN[o.endAsk])note=(note?note+' · ':'')+'고른 끝 부탁: '+ENDN[o.endAsk];
+    return {key:m.key,name:m.name,ask:m.ask,note:note}})}
+return {D:D,FK:FK,FN:FN,type:type,rule:rule,len:len,topic:topic,fill:fill,coverOf:coverOf,generic:generic,juice:juice,pool:pool,order:order,cands:cands,formKey:formKey,formRec:formRec,flabel:flabel,flagTxt:flagTxt,short:short,pass:pass,pickDm:pickDm,backDm:backDm,onUse:onUse,check:check,mind:mind}})();
+/*T8X-END*/</script>
 <script>
 (function(){
 var STAGES=['방향성','채널명','기획','대본','영상작업','편집','분석','보완'];
@@ -845,7 +950,7 @@ var SUBG={'썰':{sub:'말을 16자 안쪽으로 끊어 따라가기, 화면 아�
   '검증':{sub:'첫 화면에 질문을 크게. 끝에 답을 크게',sfx:'답이 나오는 순간 한 번',bgm:'궁금하게 만드는 곡을 작게'},
   '개그':{sub:'말 없이 자막만. 진지한 자막에 반대되는 장면',sfx:'반전이 나오는 순간 한 번',bgm:'유행하는 소리가 있으면 그것'}};
 var PARTG=[['첫 3초','영상이 시작하자마자 떠 있게. 16자 안쪽 한 줄. 제목을 읽지 말고 결과, 고민, 숫자로 시작'],['가운데','긴 문장을 통째로 옮기지 않기. 16자 안으로 끊어 말을 따라가거나 핵심 낱말만. 중요한 낱말 하나만 색을 다르게'],['마무리','부탁하는 말(저장, 댓글, 다음 편)을 크게. 2초 넘게 멈춰서 보여 주기']];
-var SHOW=[['대본을 만듭니다','대본 탭에서 편을 고르고 제목을 적은 뒤 "대본 만들기"를 누릅니다. 장면, 말, 자막, 화면, 구도가 한 번에 나옵니다.'],['내 말로 바꿉니다','노란 표시가 붙은 곳은 예시이거나 확인이 필요한 문장입니다. "고치기"를 눌러 내 말로 바꿉니다.'],['찍습니다','대본의 "화면"에 적힌 대로 찍습니다. 말 한 문장이 컷 하나입니다. 같은 자리끼리 묶어서 찍으면 빨리 끝납니다.'],['목소리를 녹음합니다','대본의 "말"을 한 문장씩 끊어서 녹음합니다.'],['편집합니다','대본 순서대로 컷을 놓고, 목소리, 자막, 효과음, 배경음악 순서로 얹습니다.'],['올리고 적습니다','올린 뒤 7일이 지나면 조회, 저장, 공유 숫자와 배운 점을 콘텐츠에 적습니다. 다음 편을 만들 때 같이 보입니다.']];
+var SHOW=[['대본을 만듭니다','대본 탭에서 편을 고르고, 제목 고르기에서 제목을 고르거나 직접 적은 뒤 "대본 만들기"를 누릅니다. 장면, 말, 자막, 화면, 구도가 한 번에 나옵니다.'],['내 말로 바꿉니다','노란 표시가 붙은 곳은 예시이거나 확인이 필요한 문장입니다. "고치기"를 눌러 내 말로 바꿉니다.'],['찍습니다','대본의 "화면"에 적힌 대로 찍습니다. 말 한 문장이 컷 하나입니다. 같은 자리끼리 묶어서 찍으면 빨리 끝납니다.'],['목소리를 녹음합니다','대본의 "말"을 한 문장씩 끊어서 녹음합니다.'],['편집합니다','대본 순서대로 컷을 놓고, 목소리, 자막, 효과음, 배경음악 순서로 얹습니다.'],['올리고 적습니다','올린 뒤 7일이 지나면 조회, 저장, 공유 숫자와 배운 점을 콘텐츠에 적습니다. 다음 편을 만들 때 같이 보입니다.']];
 var MK={}; /* 만들기 칸에 적는 중인 글 (화면을 다시 그려도 지워지지 않게) */
 var AIB={},MKT={}; /* 자동으로 쓰는 중인 편('script' | 'titles'), 추천받은 제목 */
 var ASK_WHEN='PC의 Claude가 켜져 있을 때 PD가 처리해요'; /* 정해진 시간 없음: PD가 PC에서 Claude를 켰을 때 처리한다 */
@@ -909,8 +1014,9 @@ function scriptView(it,ep,dr){
   if(S.sed&&!S.ro){
     return h+'<div class="dnote noprint">칸을 고치면 바로 저장됩니다. <span class="saved" id="saved"></span></div><div id="scs">'+sc.map(scnEdit).join('')+'</div><div class="bar noprint scf scstk"><button class="btn" data-act="scAdd">＋ 장면 추가</button><span class="sp"></span><span class="hs" id="tot">영상 약 '+scDur(sc).V+'초</span><button class="btn pri" data-act="scDone">다 고쳤습니다</button></div></div>';
   }
+  h+=t8Box(it)+t8Mind(it);
   var f3w=f3Wait(it);if(f3w)h+='<div class="dnote noprint f3w"><b>세 형태 초안이 준비돼 있어요.</b> 견주어 보고 하나를 골라요. 지금 대본은 그대로예요.<div class="bar" style="margin:8px 0 0"><button class="btn pri" data-act="smode" data-v="f3">세 형태 보기</button></div></div>';
-  h+=ruleBar(it)+scChkHtml(sc,it.subWay==='word',itForm(it),it.endAsk);
+  h+=ruleBar(it)+scChkHtml(sc,it.subWay==='word',itForm(it),it.endAsk,it);
   if(sc.length)h+='<div class="bar noprint shgo" style="margin:0"><button class="btn pri big" data-act="goShots" data-id="'+id+'">찍으러 가기 (촬영 목록)</button></div>';
   h+='<div class="bar noprint" style="margin:0">'+(S.ro?'':'<button class="btn" data-act="scEdit">고치기</button>')+'<button class="btn" data-act="scCopy" data-id="'+id+'">복사</button><button class="btn" data-act="print">인쇄</button><span class="sp"></span><button class="lnk" data-act="swhy">'+(S.swhy?'이유 숨기기':'왜 이렇게 쓰는지 보기')+'</button></div>';
   if(it.auto&&!S.ro)h+='<div class="dnote noprint">제목에 맞춰 자동으로 쓴 초안입니다. 겪지 않은 일이 들어 있을 수 있으니 읽어 보고 "고치기"로 내 이야기로 바꿔 주세요. <button class="lnk" data-act="autoOk" data-id="'+id+'">확인했습니다</button></div>';
@@ -918,7 +1024,7 @@ function scriptView(it,ep,dr){
   if(n2&&!S.ro)h+='<div class="dnote warn noprint">확인이 필요한 곳이 '+n2+'곳 있습니다. 사실인지 확인한 뒤 "고치기"로 고쳐 주세요.</div>';
   if(dr&&!S.ro)h+='<div class="dnote noprint">Claude가 이 편에 맞춰 써 둔 대본이 따로 있습니다. <button class="lnk" data-act="smode" data-v="draft">읽어 보기</button></div>';
   if(S.swhy)h+=subWhyHtml(it.subWay);
-  h+=sc.map(function(x,i){return scnView(x,i,S.swhy)}).join('');
+  h+=t8CovHtml(it)+sc.map(function(x,i){return scnView(x,i,S.swhy)}).join('');
   if(it.prep)h+='<div class="scn"><div class="scl"><b>준비물</b></div><div class="scb">'+esc(it.prep)+'</div></div>';
   if(it.capDraft)h+=capBox(String(it.capDraft).split('\n'),S.ro?'':it.id);
   if(!S.ro)h+='<div class="bar noprint scf"><button class="lnk" data-act="smode" data-v="make">대본 다시 만들기</button><button class="lnk" data-act="smode" data-v="f3">세 형태로 써 보기</button>'+(it.scenesPrev&&it.scenesPrev.length?'<button class="lnk" data-act="scBack" data-id="'+id+'">'+(it.scBacked?'새 대본으로 다시 바꾸기':'이전 대본으로 되돌리기')+'</button>':'')+'</div>';
@@ -972,7 +1078,8 @@ function f3FillN(sc){return (sc||[]).reduce(function(n,x){return n+(String(x.lin
 function f3Card(it,f,d){var id=esc(it.id),dd=scDur(d.scenes),fn=f3FillN(d.scenes),first=f3First(d.scenes);
   if(d.skip)return '<div class="f3c"><div class="f3t"><h3>'+esc(f3Lbl(it,f))+'</h3></div><div class="hs">'+esc(f3Desc(it,f))+'</div><div class="f3q">이 편에는 권하지 않아요 · '+esc(d.skip)+'</div><div class="bar" style="margin:0"><button class="btn" data-act="f3Skip" data-id="'+id+'" data-v="'+esc(f)+'">그래도 틀로 써 보기</button></div></div>';
   return '<div class="f3c'+(d.cur?' on':'')+'"><div class="f3t"><h3>'+esc(f3Lbl(it,f))+'</h3>'+(d.cur?'<span class="badge acc">지금 쓰는 것</span>':d.pre?'<span class="badge">미리 써 둔 초안</span>':'')+'</div><div class="hs">'+esc(f3Desc(it,f))+'</div>'+
-    (first&&/^〔채울 곳[^〕]*〕[.?!]?$/.test(first.trim())?'<div class="f3q f3flow">'+esc(f3Flow(d.scenes))+'</div>':first?'<div class="f3q">"'+esc(cut1(first,60))+'"</div>':'<div class="f3q hs">말 없이 자막으로 가요</div>')+
+    (function(){var tr=T8X.formRec(it,t8Opt(it),f);return tr?'<div class="f3q f3tt"><small>추천 제목</small>'+esc(tr.title)+(tr.flag?'<em class="t8f">'+esc(T8X.flagTxt(tr.flag))+'</em>':'')+'</div>':''})()+
+    (first&&/^〔채울 곳[^〕]*〕[.?!]?$/.test(first.trim())?'<div class="hs f3fm">흐름: '+esc(f3Flow(d.scenes))+'</div>':first?'<div class="hs f3fm">첫 말: "'+esc(cut1(first,60))+'"</div>':'<div class="hs f3fm">첫 말 없이 자막으로 가요</div>')+
     '<div class="f3m">'+(dd.v?durNV(dd):'아직 장면이 없어요')+'<br>채울 곳 '+fn+'곳'+(fn?' (말 기준)':'')+'</div>'+
     '<div class="bar" style="margin:0"><button class="btn" data-act="f3Use" data-id="'+id+'" data-v="'+esc(f)+'"'+(d.cur||S.ro||!d.scenes.length?' disabled':'')+'>'+(d.cur?'지금 쓰는 대본':'이 대본으로 쓰기')+'</button><button class="btn" data-act="f3Full" data-v="'+esc(f)+'">전체 보기</button></div></div>'}
 /* 흐름 한 줄: 장면 이름(앞 번호 · 괄호 떼고)을 → 로 */
@@ -995,6 +1102,7 @@ function f3Use(it,f){var d=f3Drafts(it)[f];if(!d||!d.scenes.length||S.ro)return;
   if(keep){var ar=Array.isArray(it.scenesArch)?it.scenesArch:[];if(scFilled(it).length)dm.scenesArch=ar.concat([{at:Date.now(),scenes:it.scenes,by:'f3'}]);var nk={};Object.keys(it.setBack.f||{}).forEach(function(k){nk[k]=it.setBack.f[k]});BK.forEach(function(k){if(k in dm&&!(k in nk))nk[k]=''});dm.setBack={f:nk,s:it.setBack.s}}
   else if(had){dm.scenesPrev=it.scenes;dm.autoPrev=it.auto||0}if(it.auto)dm.auto=0;if(grp(it.stage)===0)dm.stage='대본';
   S.smode='';S.f3i='';S.sed=false;S.fix=null;S.rkOpen=null;if(S.rkP)delete S.rkP[it.id];if(!keep){withBack(it,dm);if(dm.setBack)BK.forEach(function(k){if(k in dm&&!(k in dm.setBack.f))dm.setBack.f[k]=it[k]==null?'':it[k]})}
+  var tu=T8X.onUse(it,T8X.formRec(it,t8Opt(it),f),Date.now());for(var tk in tu)dm[tk]=tu[tk];
   upd('items',it.id,dm).then(function(){render();window.scrollTo(0,0)});
   var fn=fillN({scenes:dm.scenes});say('"'+f3Lbl(it,f)+'" 대본으로 바꿨어요.'+(had?' 이전 대본은 보관했어요.':'')+(fn?' 채울 곳 '+fn+'곳을 채워 주세요.':''),5000)}
 /* 끝 부탁 바꾸기 (세 형태로 쓴 대본): 마무리 장면의 말 · 자막과 캡션의 부탁 줄을 같이 바꾼다. 바꾸기 전 대본은 되돌릴 수 있게 보관 */
@@ -1014,12 +1122,48 @@ function f3EndDo(it,e){if(!F3END[e]||S.ro)return false;var sc=f3EndSet(it,it.sce
   var dm={scenes:sc,endAsk:e,capDraft:f3CapEnd(it,it.capDraft,e).join('\n'),endPrev:{scenes:it.scenes||[],endAsk:it.endAsk||'',capDraft:it.capDraft||'',s:scSig(sc)}};upd('items',it.id,dm).then(function(){render()});return sc}
 function f3EndBackOk(it){var p=it&&it.endPrev;return !!(p&&p.s&&Array.isArray(p.scenes)&&p.s===scSig(it.scenes||[]))}
 function f3EndBack(it){if(!f3EndBackOk(it)||S.ro)return false;var p=it.endPrev;upd('items',it.id,{scenes:p.scenes,endAsk:p.endAsk,capDraft:p.capDraft,endPrev:null}).then(function(){render()});return true}
+/* ---------- 제목 고르기 (편 제목 + 표지 글 두 줄). 저절로 바꾸지 않고 사람이 고른다. 처음 제목은 tBack 에 한 번만 보관 ---------- */
+function t8Pre(it){var b=null;S.asks.forEach(function(a){if(a.ch!==S.ch||a.kind!=='t8'||a.item!==it.id||a.status!=='done'||a.deleted||!a.res||!Array.isArray(a.res.cands)||!a.res.cands.length)return;if(!b||(a.at||0)>(b.at||0))b=a});return b?b.res.cands:null}
+function t8Opt(it){return {pre:t8Pre(it),juice:f3Juice(it),made:f3Made(it)}}
+function t8Cands(it){return T8X.cands(it,t8Opt(it))}
+function t8Cov(it){return (Array.isArray(it.cover)?it.cover:[]).concat(['','']).slice(0,2).map(String)}
+function t8Card(it,c,i){var on=String(it.title||'').trim()===c.title&&!!it.tPick&&it.tPick.title===c.title,id=esc(it.id);
+  return '<div class="t8c'+(c.rec?' rec':'')+'"><div class="t8ty"><small>'+esc(c.tname||'')+(c.fl?' · '+esc(c.fl)+' 대본용':'')+'</small>'+(c.rec?'<span class="badge acc">추천</span>':'')+(on?'<span class="badge">지금 제목</span>':'')+'</div>'+
+    '<div class="t8t">'+esc(T8X.short(c.title))+'</div>'+(c.ex&&/〔/.test(c.title)?'<div class="t8ex">예: '+esc(T8X.short(c.ex))+'</div>':'')+
+    '<div class="t8cv"><small>표지 글</small><b>'+esc(T8X.short(c.cover[0]||''))+'</b>'+(c.cover[1]?'<b>'+esc(T8X.short(c.cover[1]))+'</b>':'')+'</div>'+
+    (c.mind?'<div class="t8w"><small>왜 눌러 보나</small>'+esc(c.mind)+'</div>':'')+
+    (c.rec&&c.why?'<div class="t8w"><small>추천 이유</small>'+esc(c.why)+'</div>':'')+
+    (c.flag?'<div class="t8f">'+esc(T8X.flagTxt(c.flag))+(c.why&&!c.rec&&!(/쿠팡/.test(c.why)&&/쿠팡/.test(c.flag)&&!/확인 필요/.test(c.flag))?' · '+esc(c.why):'')+'</div>':'')+
+    (S.ro?'':'<button class="btn" data-act="t8Pick" data-id="'+id+'" data-v="'+i+'"'+(on?' disabled':'')+'>'+(on?'지금 제목':'이 제목으로')+'</button>')+'</div>'}
+function t8Box(it,noEd){var l=t8Cands(it);if(!l.length)return '';var more=!!(S.t8more||{})[it.id],sh=more?l:l.slice(0,3),id=esc(it.id);
+  var h='<div class="t8 noprint"><div class="t8h"><h3>제목 고르기</h3><span class="hs">처음에 멈추고 누르게 하는 제목이에요. 고르면 편 제목과 표지 글이 바뀌어요.</span></div>'+(!noEd&&/〔/.test(it.title||'')&&!S.ro?'<label class="t8ed"><span>〔 〕 칸을 채워 주세요</span><input data-f="title" data-t8ed="1" value="'+esc(it.title||'')+'" aria-label="편 제목"></label>':'')+'<div class="t8g">'+sh.map(function(c,i){return t8Card(it,c,i)}).join('')+'</div>';
+  h+='<div class="bar" style="margin:0">'+(l.length>3?'<button class="btn" data-act="t8More" data-id="'+id+'">'+(more?'접기':'더 보기 ('+(l.length-3)+'개)')+'</button>':'')+(it.tBack&&!S.ro?'<button class="btn" data-act="t8Back" data-id="'+id+'">이전 제목으로 되돌리기</button>':'')+'</div>';
+  return h+'</div>'}
+function t8Pick(it,i){var c=t8Cands(it)[+i];if(!c||S.ro)return;var dm=T8X.pickDm(it,c,Date.now());if(MK[it.id])delete MK[it.id].title;
+  var bl=/〔/.test(c.title);upd('items',it.id,dm).then(function(){render();if(bl)setTimeout(function(){var e=app.querySelector('[data-t8ed]')||document.getElementById('mkTitle');if(!e)return;e.focus();var a=e.value.indexOf('〔'),b=e.value.indexOf('〕',a);if(a>=0&&b>a)e.setSelectionRange(a,b+1)},60)});
+  say(bl?'틀을 넣었어요. 〔 〕 칸을 바로 고쳐 주세요.':'제목을 바꿨어요. "이전 제목으로 되돌리기"로 돌아갈 수 있어요.',4000)}
+function t8Back(it){var dm=T8X.backDm(it);if(!dm||S.ro)return;if(MK[it.id])delete MK[it.id].title;upd('items',it.id,dm).then(function(){render()});say('처음 제목으로 되돌렸어요.',2500)}
+/* 표지 글 (대본 맨 위, 1장면 위): 두 줄을 바로 고친다 */
+function t8CovHtml(it){var cv=t8Cov(it);if(S.ro)return cv[0]||cv[1]?'<div class="t8cov"><span class="t8lb">표지 글</span><div class="t8ro"><b>'+esc(cv[0])+'</b><b>'+esc(cv[1])+'</b></div></div>':'';
+  return '<div class="t8cov noprint"><span class="t8lb">표지 글<small>첫 화면에 크게 뜨는 두 줄</small></span><div class="t8in"><input data-t8cov="0" value="'+esc(cv[0])+'" placeholder="1줄 (12자 안쪽)" aria-label="표지 글 1줄"><input data-t8cov="1" value="'+esc(cv[1])+'" placeholder="2줄 (12자 안쪽)" aria-label="표지 글 2줄"></div><span class="saved" id="t8sv"></span></div>'}
+function t8CovSave(){var id=eid();if(!id||S.ro)return;var v=[0,1].map(function(i){var e=app.querySelector('[data-t8cov="'+i+'"]');return e?e.value:''});clearTimeout(timers.t8c);
+  timers.t8c=setTimeout(function(){var s=document.getElementById('t8sv');if(s)s.textContent='저장 중';upd('items',id,{cover:v}).then(function(){var s=document.getElementById('t8sv');if(s)s.textContent='저장됨'})},700)}
+/* 제목 기준 점검 (알리기만) */
+function t8Chk(it){var sc=it.scenes||[],s1=(sc.filter(function(x){return String(x.k||'')!=='고지'})[0]||{}).sub,cp=/쿠팡/.test(it.corner||'')||sc.some(function(x){return String(x.k||'')==='고지'||/쿠팡/.test(String(x.line||'')+String(x.sub||'')+String(x.screen||''))});
+  var tp=it.tPick&&it.tPick.title===String(it.title||'').trim()?it.tPick:{};return T8X.check({title:it.title,cover:t8Cov(it),type:tp.type||'',flag:tp.flag||'',coupang:cp,sub1:s1,form:scFilled(it).length?T8X.formKey(it,f3Made(it)):'',pform:tp.form||'',juice:f3Juice(it)})}
+/* 지킨 제목 기준 (통과한 것) */
+function t8Pass(it){var tp=it.tPick&&it.tPick.title===String(it.title||'').trim()?it.tPick:null,sc=it.scenes||[],s1=(sc.filter(function(x){return String(x.k||'')!=='고지'})[0]||{}).sub;
+  return T8X.pass({title:it.title,cover:t8Cov(it),picked:!!tp,hide:tp&&tp.hide,answer:tp&&tp.answer,type:tp&&tp.type||'',flag:tp&&tp.flag||'',sub1:s1})}
+/* 보는 사람 마음 다섯 가지 (접힌 한 줄) */
+function t8Mind(it){var tp=it.tPick&&it.tPick.title===String(it.title||'').trim()?it.tPick:{},l=T8X.mind({type:tp.type,answer:tp.answer,endAsk:it.endAsk});if(!l.length)return '';
+  return '<details class="t8m noprint"'+((S.t8mo||{})[it.id]?' open':'')+' data-t8mo="'+esc(it.id)+'"><summary>보는 사람 마음 · 다섯 가지 물음</summary><ol>'+l.map(function(m){return '<li><b>'+esc(m.name)+'</b><span>'+esc(m.ask)+'</span>'+(m.note?'<em>'+esc(m.note)+'</em>':'')+'</li>'}).join('')+'</ol></details>'}
 function makeForm(it,ep,has,dr){
   if(S.ro)return '<div class="panel sheet">'+scHead(it,ep)+'<div class="hs">아직 대본이 없습니다.</div></div>';
   var t=tplFor(it).t,cs=corners(),mo=mkOpt(it),as=mo.rv==='2'?t2Asks(it,mo):tplAsks(t),df=MK[it.id]||{},ans=Object.assign({},it.ans||{},df.ans||{}),ttl=df.title!=null?df.title:(it.title||''),id=esc(it.id),busy=AIB[it.id]==='script',dis=busy?' disabled':'';
-  var h='<div class="panel mk"><div class="sth"><h2 class="sht">'+(has?'대본 다시 만들기':'대본 만들기')+'</h2><div class="hs">'+esc(it.corner?(it.corner+(ep[it.id]?' '+ep[it.id]+'편':'')):'코너 없음')+' · 제목만 적어도 장면, 말, 자막, 화면, 구도가 한 번에 나옵니다.</div></div>';
+  var h='<div class="panel mk"><div class="sth"><h2 class="sht">'+(has?'대본 다시 만들기':'대본 만들기')+'</h2><div class="hs">'+esc(it.corner?(it.corner+(ep[it.id]?' '+ep[it.id]+'편':'')):'코너 없음')+' · 제목을 고르거나 적으면 장면, 말, 자막, 화면, 구도가 한 번에 나옵니다.</div></div>';
+  if(!busy)h+=t8Box(it,1)+t8Mind(it);
   if(!busy)h+='<div class="bar" style="margin:0"><button class="btn" data-act="smode" data-v="f3">세 형태로 써 보기 (꿀팁 · '+esc(F3X.label('재료 정보',f3Juice(it)))+' · 후기)</button></div>';
-  h+='<div class="mkl"><label for="mkTitle">제목<small>'+(S.noAi?'지금은 AI를 쓸 수 없어요. 제목을 직접 적어 주세요':(S.aiOk?'비워 두면 제목까지 정해서 씁니다':'제목을 적어 주세요'))+'</small></label><div class="mkt"><input id="mkTitle" data-f="title" value="'+esc(ttl)+'" placeholder="예: '+esc(mo.rv==='2'&&t.exTitle?yoS(t.exTitle):(t.exTitle||'영상 제목'))+'"'+dis+'><button class="btn" id="mkTB" data-act="mkTitles" data-id="'+id+'"'+(AIB[it.id]?' disabled':'')+'>제목 추천 받기</button></div><div id="mkT" data-id="'+id+'">'+mkTHtml(it.id)+'</div></div>';
+  h+='<div class="mkl"><label for="mkTitle">제목<small>'+(S.noAi?'위 제목 틀에서 고르거나 직접 적어 주세요':(S.aiOk?'비워 두면 제목까지 정해서 씁니다':'위 제목 틀에서 고르거나 직접 적어 주세요'))+'</small></label><div class="mkt"><input id="mkTitle" data-f="title" value="'+esc(ttl)+'" placeholder="예: '+esc((t8Cands(it).filter(function(c){return c.ex})[0]||{}).ex||(mo.rv==='2'&&t.exTitle?yoS(t.exTitle):(t.exTitle||'영상 제목')))+'"'+dis+'><button class="btn" id="mkTB" data-act="mkTitles" data-id="'+id+'"'+(AIB[it.id]?' disabled':'')+'>제목 추천 받기</button></div><div id="mkT" data-id="'+id+'">'+mkTHtml(it.id)+'</div></div>';
   if(!it.corner&&cs.length)h+='<label>코너<small>고르면 그 코너에 맞는 틀로 만듭니다</small><select id="mkCorner"'+dis+'><option value="">코너 없이 만들기</option>'+cs.map(function(x){return '<option>'+esc(x)+'</option>'}).join('')+'</select></label>';
   h+=mkOptHtml(it,busy);
   if(as.length)h+='<div class="mkq"><div class="hs">'+(S.noAi?'적은 말이 그대로 대본에 들어갑니다. 지금은 AI를 쓸 수 없어서 비워 둔 곳은 〔채울 곳〕으로 남습니다.':(S.aiOk?'적지 않아도 됩니다. 적으면 그 말이 그대로 대본에 들어가고, 비워 둔 곳은 제목에 맞춰 자동으로 씁니다.':'적은 말이 그대로 대본에 들어갑니다. 비워 둔 곳은 〔채울 곳〕으로 남을 수 있어요.'))+(as.some(function(a){return a.need})?' 확인이 필요한 답은 비워 두면 지어내지 않고 빈칸으로 둡니다.':'')+'</div>'+as.map(function(a){return '<label>'+esc(a.q)+(a.need?'<small>확인한 내용만 적어 주세요</small>':'')+'<textarea data-mk="'+esc(a.k)+'" placeholder="'+(a.ex?'예: '+esc(mo.rv==='2'?yoS(a.ex):a.ex):'')+'"'+dis+'>'+esc(ans[a.k]||'')+'</textarea></label>'}).join('')+'</div>';
@@ -1056,7 +1200,7 @@ function mkTpl(mi,an,mt,mc2,msg,opt){
   var mpv=S.items.filter(function(i){return i.ch===mi.ch&&i.id!==mi.id&&mc2&&i.corner===mc2&&i.bgm}).sort(byOrder).pop();
   if(!mi.subStyle){if(v2)dm.subStyle=lbl(SUBW,opt.sub)+': '+SUBWD[opt.sub];else if(mtp.subStyle)dm.subStyle=mtp.subStyle;else if(mgs)dm.subStyle=mgs.sub}
   if(opt&&opt.fixNote)msg=(msg?msg+' ':(hadM?'대본을 다시 만들었습니다.':'대본을 만들었습니다.')+' ')+opt.fixNote;
-  if(v2&&!String(mt||'').trim())msg=(msg?msg+' ':(hadM?'대본을 다시 만들었습니다.':'대본을 만들었습니다.')+' ')+'제목이 비어 있어요. 제목을 적어 주세요.';
+  if(v2&&!String(mt||'').trim())msg=(msg?msg+' ':(hadM?'대본을 다시 만들었습니다.':'대본을 만들었습니다.')+' ')+'제목이 비어 있어요. 위 제목 고르기에서 고르거나 적어 주세요.';
   var hk=scCheck(mrows).h;if(hk)msg=(msg?msg+' ':(hadM?'대본을 다시 만들었습니다.':'대본을 만들었습니다.')+' ')+'건강 효과를 단정하는 말이 '+hk+'곳 있습니다. 글은 그대로 두었으니 대본 위 확인 줄을 보고 고쳐 주세요.';
   if(!mi.bgm){if(mpv)dm.bgm=mpv.bgm;else if(mtp.bgm)dm.bgm=mtp.bgm;else if(mgs)dm.bgm=mgs.bgm}
   if(grp(mi.stage)===0)dm.stage='대본';
@@ -1111,7 +1255,7 @@ function scSide(it,mode,dr){
 }
 function scripts(){
   var items=chItems(),ep=epMap(items);
-  var h='<div class="bar noprint"><h2 class="h1">대본</h2><span class="hs">편을 고르고 제목만 적으면 대본이 나옵니다.</span></div>';
+  var h='<div class="bar noprint"><h2 class="h1">대본</h2><span class="hs">편을 고르고 제목을 고르거나 적으면 대본이 나옵니다.</span></div>';
   if(!items.length)return h+'<div class="empty">아직 콘텐츠가 없습니다.<br><br>'+(S.ro?'':'<button class="btn pri" data-act="newItem" data-to="script">첫 편 만들기</button>')+'</div>';
   var cur=S.sid==='all'?null:itemBy(S.sid);if(cur&&cur.ch!==S.ch)cur=null;
   if(!cur&&S.sid!=='all'){cur=nowItem(items);S.sid=cur?cur.id:null;S.smode='';S.sed=false}
@@ -1589,9 +1733,10 @@ function scCheck(sc,word,form,end){var r={h:0,f:0,l:0,d:0,e:0,n:0,hs:[],fs:[],ls
   if(h){r.h++;r.hs.push([i+1,1])}var bw=banWords(x);bw.forEach(function(b){if(b.k==='h')r.hw.push([i+1,b.w]);if(b.k==='u')r.uw.push([i+1,b.w])});if(bw.some(function(b){return b.k==='u'})){r.u++;r.us.push([i+1,1])}if(f){r.f+=f;r.fs.push([i+1,f])}if(d&&!word)l=0;/* 말을 통째로 옮긴 자막은 d 하나로만 센다 */if(l){r.l+=l;r.ls.push([i+1,l])}if(d){r.d++;r.ds.push([i+1,1])}});
   /* 형태별 점검(출처 · 몸 변화 단정 · 전해 들은 말), 부정과 반전 알림, 자료 받기 알림 */
   var q=F3X.chk(sc,form||''),tq=F3X.taste(sc);r.o=q.o;r.os=q.os;r.b=q.b;r.bs=q.bs;r.bw=q.bw;r.r=q.r;r.rs=q.rs;r.m=tq.m;r.ms=tq.ms;r.mw=tq.mw;r.j=tq.j;r.js=tq.js;r.fi=end==='file'?1:0;r.cp=(sc||[]).some(function(x){return String(x.k||'')==='고지'||/쿠팡/.test(String(x.line||'')+String(x.sub||'')+String(x.screen||''))})?1:0;return r}
-function scChkHtml(sc,word,form,end){var c=scCheck(sc,word,form,end),p=[],go=function(l){return l.map(function(n){return '<button class="lnk" data-act="scGo" data-v="'+n[0]+'">'+n[0]+(n[1]>1?'×'+n[1]:'')+'</button>'}).join(' ')};
+function scChkHtml(sc,word,form,end,it){var c=scCheck(sc,word,form,end),p=[],go=function(l){return l.map(function(n){return '<button class="lnk" data-act="scGo" data-v="'+n[0]+'">'+n[0]+(n[1]>1?'×'+n[1]:'')+'</button>'}).join(' ')};
   if(c.e)p.push('채울 곳 '+c.es.length+'곳 (장면 '+go(c.es)+')');if(c.h)p.push('건강 단정 말 '+c.h+'곳 (장면 '+go(c.hs)+')');if(c.f)p.push('"~습니다" 말끝 '+c.f+'곳 (장면 '+go(c.fs)+')');if(c.l)p.push('16자 넘는 자막 '+c.l+'곳 (장면 '+go(c.ls)+')');if(c.d)p.push('말과 같은 자막 '+c.d+'곳 (장면 '+go(c.ds)+')');if(c.n)p.push('자막이 길어요 (장면 '+go(c.ns)+')');if(c.u)p.push('PD와 정할 말 '+c.u+'곳 (장면 '+go(c.us)+')');
   chkF3(c).forEach(function(x){p.push(x.t+(x.s.length?' (장면 '+go(x.s)+')':''))});
+  if(it)t8Chk(it).forEach(function(x){p.push('제목 · '+esc(x.t))});
   return p.length?'<div class="dnote'+(c.h||c.e||c.o||c.b||(c.r>1)?' warn':'')+' noprint" id="scChk">확인 · '+p.join(' · ')+'</div>':''}
 /* 형태 점검과 알림: 확인 줄과 점검 칸이 같이 쓴다. info = 알림(막지 않음) */
 function chkF3(c){var o=[];if(c.o)o.push({k:'o',t:'출처 빈 사실 장면 '+c.o+'곳',s:c.os});if(c.b)o.push({k:'b',t:'몸 변화를 단정하는 말 '+c.b+'곳',s:c.bs});
@@ -1628,7 +1773,7 @@ var MAKE=[
  ['대본과 맞춰 찍기',['대본의 말 한 문장이 컷 하나입니다. 한 컷은 1~2초만 쓰입니다.','말에 나오는 물건이 그 순간 화면에 있어야 합니다. "주스"라고 말할 때 주스가 보이게.','컷마다 5초씩 넉넉히 찍습니다. 앞뒤는 편집에서 자릅니다.','대본 순서대로 찍지 않습니다. 같은 구도, 같은 자리끼리 묶어서 찍으면 빨리 끝납니다. 콘텐츠 안의 촬영 목록에 체크하며 찍습니다.','첫 3초 장면은 세 번 찍어 둡니다. 가장 잘 나온 것을 고릅니다.']],
  ['얼굴 없이 찍기',['손, 물건, 뒷모습, 그림자로 "내가 하는 중"을 보여 줍니다.','거울, 창, 숟가락 같은 반사되는 곳에 얼굴이 비치는지 봅니다.','병원 이름, 내 이름, 접수 번호, 차 번호는 찍기 전에 가립니다.']],
  ['목소리 녹음',['조용한 방에서, 옷장 앞이나 이불 가까이에서 녹음하면 울림이 줄어듭니다.','폰을 입에서 한 뼘 떨어뜨립니다.','한 문장씩 끊어서 녹음합니다. 틀리면 그 문장만 다시.','평소보다 조금 빠르게 말합니다. 느리면 넘깁니다.']],
- ['편집 순서',['1. 쓸 컷만 고릅니다.','2. 대본 순서로 놓습니다.','3. 목소리를 얹습니다.','4. 컷 길이를 말에 맞춰 자릅니다. 말이 끝나면 바로 다음 컷.','5. 자막을 넣습니다. 대본의 자막 칸 그대로.','6. 효과음은 대본에 적은 곳만.','7. 배경음악은 목소리가 또렷이 들릴 만큼 작게.','8. 표지에 제목을 크게 넣습니다.']],
+ ['편집 순서',['1. 쓸 컷만 고릅니다.','2. 대본 순서로 놓습니다.','3. 목소리를 얹습니다.','4. 컷 길이를 말에 맞춰 자릅니다. 말이 끝나면 바로 다음 컷.','5. 자막을 넣습니다. 대본의 자막 칸 그대로.','6. 효과음은 대본에 적은 곳만.','7. 배경음악은 목소리가 또렷이 들릴 만큼 작게.','8. 표지에 고른 표지 글 두 줄을 크게 넣습니다.']],
  ['올릴 때',['글 첫 줄에 저장하거나 공유할 이유를 씁니다.','해시태그는 3~5개만. 주제에 딱 맞는 것으로.','올리고 한 시간 동안 달리는 댓글에 답합니다.','7일 뒤 조회, 저장, 공유 숫자와 배운 점을 콘텐츠에 적습니다. 다음 편을 만들 때 같이 보입니다.']]
 ];
 var FAQ0=[['장비가 필요한가요?','폰 하나면 됩니다. 세워 둘 때는 컵이나 책에 기대면 됩니다.'],['몇 초로 만들어야 하나요?','처음에는 20~30초로 짧게 만듭니다. 대본의 초를 더한 숫자가 대본 위에 나옵니다.'],['편집은 무엇으로 하나요?','인스타그램 안의 편집 기능이나 무료 편집 앱이면 충분합니다. 자막과 컷 자르기만 되면 됩니다.'],['말을 꼭 넣어야 하나요?','아닙니다. 개그나 브이로그는 자막만으로도 됩니다. 대본의 말 칸을 비우고 자막 칸만 채우면 됩니다.']];
@@ -1758,8 +1903,10 @@ function edChecks(it,so){
   if(iss.length){h+=so?'<div class="n"><i>!</i><span>대본에 고칠 곳 '+iss.length+'가지: '+iss.map(function(x){return x.t+(x.k==='h'&&cc.hw.length?' ('+qw(cc.hw)+')':'')+(x.k==='b'&&cc.bw.length?' ('+qw(cc.bw)+')':'')}).join(' · ')+' <small>(장면은 대본 위 확인 줄)</small></span></div>':iss.map(function(x){return '<div class="n"><i>!</i><span>'+x.t+(x.k==='h'&&cc.hw.length?' ('+qw(cc.hw)+')':'')+(x.k==='b'&&cc.bw.length?' ('+qw(cc.bw)+')':'')+' · 장면 '+go(x.s)+'</span></div>'}).join('');
     var nx=chkNext(iss,it);if(nx&&!S.ro)h+='<div class="chknx">'+nx+'</div>'}
   inf.forEach(function(x){if(x.k==='u')h+='<div class="n i"><i>i</i><span>'+x.t+' ('+qw(cc.uw)+')'+(so?'':' · 장면 '+go(x.s))+' · 올리기 전에 PD와 정해요</span></div>';else h+='<div class="n i"><i>i</i><span>'+esc(x.t)+(x.k==='m'&&cc.mw.length?' ('+qw(cc.mw)+')':'')+(so||!x.s.length?'':' · 장면 '+go(x.s))+'</span></div>'});
+  if(scFilled(it).length)t8Chk(it).forEach(function(x){h+='<div class="n i"><i>i</i><span>제목 · '+esc(x.t)+'</span></div>'});
+  if(scFilled(it).length)t8Pass(it).forEach(function(x){if(x.soft)h+='<div class="n i"><i>i</i><span>'+esc(x.t)+'</span></div>';else good.push([1,'제목 · '+esc(x.t)])});
   h+=bad.map(function(x){return '<div><i></i>'+x[1]+'</div>'}).join('');
-  if(good.length){var gh=good.map(function(x){return '<div class="y"><i>✓</i>'+x[1]+'</div>'}).join('');h+=nfix||bad.length?'<details class="chkok"><summary>통과한 것 '+good.length+'가지</summary>'+gh+'</details>':gh}
+  if(good.length){var gh=good.map(function(x){return '<div class="y"><i>✓</i>'+x[1]+'</div>'}).join('');h+=nfix||bad.length||good.length>4?'<details class="chkok"><summary>통과한 것 '+good.length+'가지</summary>'+gh+'</details>':gh}
   return h+'</div>'}
 function shotList(it){var ss=shotStat(it),l=ss.l,ns=[];(it.scenes||[]).forEach(function(x,i){if(noShot(x)&&!adOnly(x))ns.push(i+1)});
   var ad=((it.scenes||[]).some(adOnly)?'<div class="shad">고지 자막은 편집할 때 넣어요</div>':'')+(ns.length?'<div class="shad">'+ns.join(', ')+'번 장면은 따로 찍지 않아요</div>':''),eg=l.some(function(r){return /^\(예\)/.test(r.t)})?'<div class="shad">화면은 예시예요. 비슷하게 찍으면 돼요.</div>':'';
@@ -1797,7 +1944,7 @@ function editor(it){
   /* ② 쓰기 */
   var c=curConcept();
   h+='<div class="edc"><div class="lab">② 쓰기</div><div class="panel diffc"><h2>차별화 한 가지</h2>'+(c.l3||c.diff?'<div class="guide">이 크리에이터의 자리: '+esc(c.l3||c.diff)+'</div>':'')+ta('gap',it,'고른 레퍼런스에는 없고 이 영상에만 있는 것',64)+'</div>';
-  h+='<div class="panel"><h2>기획</h2><div class="cols">'+F('기획의도','왜 만들고 누가 보나',ta('intent',it,'',70))+F('포인트','이 영상만의 한 가지',ta('point',it,'',70))+'</div>'+F('저장하거나 공유할 이유','글 첫 줄에 쓸 말',ta('cta',it,'',56))+(it.story||!S.ro?'<details'+(it.story?' open':'')+'><summary>스토리 메모</summary>'+ta('story',it,'전체 흐름을 글로 적고 싶을 때',80)+'</details>':'')+'</div>';
+  h+='<div class="panel"><h2>기획</h2><div class="cols">'+F('기획의도','왜 만들고 누가 보나',ta('intent',it,'',70))+F('포인트','이 영상만의 한 가지',ta('point',it,'',70))+'</div>'+F('저장하거나 공유할 이유','글 첫 줄에 쓸 말',ta('cta',it,'',56))+t8Mind(it)+(it.story||!S.ro?'<details'+(it.story?' open':'')+'><summary>스토리 메모</summary>'+ta('story',it,'전체 흐름을 글로 적고 싶을 때',80)+'</details>':'')+'</div>';
   var sc=it.scenes||[],nsc=scFilled(it).length,drf=nsc?null:draftOf(it);
   h+='<div class="panel"><h2>대본'+(nsc?' <span class="badge acc">'+scSum(it)+'</span>':'')+'</h2>';
   if(nsc)h+='<div class="scp">'+sc.map(function(x,i){return '<div><span>'+esc(x.k||(i+1)+'번')+'</span><div>'+esc(x.line||x.sub||x.screen||'')+'</div></div>'}).join('')+'</div>';
@@ -2111,6 +2258,7 @@ function saveConcept(el){
 document.addEventListener('input',function(e){var el=e.target;
   var cid=eid();
   if(el.id==='fdIn')S.fdText=el.value;
+  if(el.dataset&&el.dataset.t8cov!=null)t8CovSave();
   if(el.id==='mkTitle'&&cid){(MK[cid]=MK[cid]||{}).title=el.value}
   if(el.dataset&&el.dataset.mk&&cid&&!S.ro){var mk=MK[cid]=MK[cid]||{};(mk.ans=mk.ans||{})[el.dataset.mk]=el.value;clearTimeout(timers.mk);
     timers.mk=setTimeout(function(){var it1=itemBy(cid);if(!it1||!MK[cid]||!MK[cid].ans)return;upd('items',cid,{ans:Object.assign({},it1.ans||{},MK[cid].ans)})},900)}
@@ -2137,6 +2285,7 @@ document.addEventListener('change',function(e){var el=e.target;
   if(el.dataset&&el.dataset.pchk&&S.open&&!S.ro){var ipc=itemBy(S.open);if(ipc){var pco=Object.assign({},ipc.postChk||{});pco[el.dataset.pchk]=el.checked;upd('items',ipc.id,{postChk:pco})}}
   if(el.id==='pick'&&el.value){var it=S.items.filter(function(i){return i.id===S.open})[0];if(it){var ids=(it.refIds||[]).concat([el.value]);upd('items',it.id,{refIds:ids}).then(function(){render()})}el.blur()}
 });
+document.addEventListener('toggle',function(e){var el=e.target;if(el&&el.dataset&&el.dataset.t8mo){S.t8mo=S.t8mo||{};S.t8mo[el.dataset.t8mo]=el.open}},true);
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.open){e.preventDefault();e.target.click()}});
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-sec],[data-tab],[data-act],[data-stage],[data-form],[data-next],[data-refedit],[data-open],[data-step],[data-unref],[data-scdel],[data-sub]');if(!b)return;var d=b.dataset;
@@ -2190,6 +2339,9 @@ document.addEventListener('click',function(e){
     case 'f3Full':S.f3i=d.v||'';render();window.scrollTo(0,0);return;
     case 'f3EndBack':var eb=itemBy(d.id);if(eb&&f3EndBack(eb))say('바로 전 끝 부탁으로 되돌렸어요.',3000);return;
     case 'f3Skip':S.f3ok=S.f3ok||{};S.f3ok[d.id+'|'+d.v]=1;render();return;
+    case 't8Pick':var tq=itemBy(d.id);if(tq)t8Pick(tq,d.v);return;
+    case 't8Back':var tb=itemBy(d.id);if(tb)t8Back(tb);return;
+    case 't8More':S.t8more=S.t8more||{};S.t8more[d.id]=!S.t8more[d.id];render();return;
     case 'f3Use':var fu=itemBy(d.id);if(!fu||S.ro)return;if(AQ.open)askClose();f3Use(fu,d.v);return;
     case 'f3Go':if(AQ.open)askClose();if(d.v){S.f3ok=S.f3ok||{};S.f3ok[d.id+'|'+d.v]=1}S.tab='script';S.sid=d.id;S.open=null;S.sed=false;S.smode='f3';S.f3i=d.v||'';setTab('script');window.scrollTo(0,0);return;
     case 'capCopy':var cc0=itemBy(d.id);if(!cc0||!cc0.capDraft)return;var ctx=String(cc0.capDraft),okk=function(){say('캡션 초안을 복사했어요. 〔채울 곳〕을 채워 올려요.',3000)};
@@ -2234,8 +2386,8 @@ document.addEventListener('click',function(e){
         delete AIB[tid];if(j&&j.left!=null)S.aiLeft=j.left;else if(j&&j.err==='limit')S.aiLeft=0;if(j&&j.ok)S.aiOk=1;
         if(j&&(j.err==='noai'||j.err==='limit'))S.noAi=j.err;
         if(j&&j.ok&&j.out&&j.out.titles&&j.out.titles.length)MKT[tid]=j.out.titles;
-        else say(j&&j.err==='limit'?'오늘 자동으로 쓸 수 있는 횟수를 다 썼습니다. 내일 다시 됩니다. 제목은 직접 적어 주세요.':j&&j.err==='noai'?'지금은 AI를 쓸 수 없어서 제목을 추천하지 못해요. 제목을 직접 적어 주세요.':'지금은 제목을 추천하지 못했습니다. 잠시 뒤에 다시 눌러 주세요.',6000);
-        if(S.noAi){var tl=document.querySelector('label[for=mkTitle] small');if(tl)tl.textContent='지금은 AI를 쓸 수 없어요. 제목을 직접 적어 주세요'}
+        else say(j&&j.err==='limit'?'오늘 자동으로 쓸 수 있는 횟수를 다 썼습니다. 내일 다시 됩니다. 위 제목 틀에서 고르거나 직접 적어 주세요.':j&&j.err==='noai'?'지금은 AI를 쓸 수 없어서 제목을 추천하지 못해요. 위 제목 틀에서 고르거나 직접 적어 주세요.':'지금은 제목을 추천하지 못했습니다. 잠시 뒤에 다시 눌러 주세요.',6000);
+        if(S.noAi){var tl=document.querySelector('label[for=mkTitle] small');if(tl)tl.textContent='위 제목 틀에서 고르거나 직접 적어 주세요'}
         mkTDraw(tid)});return;
     case 'mkPick':var pe=document.getElementById('mkTitle');if(!pe||S.ro||pe.disabled)return;pe.value=d.v;(MK[d.id]=MK[d.id]||{}).title=d.v;clearTimeout(timers.title);upd('items',d.id,{title:d.v});
       [].forEach.call(app.querySelectorAll('#mkT .chip'),function(c){c.classList.toggle('on',c.dataset.v===d.v)});return;
@@ -2398,8 +2550,8 @@ var FAQ=[
  ['f3','새 콘텐츠,새 편,1편,편 만들,콘텐츠 만들,콘텐츠 추가','새 콘텐츠는 어떻게 만들어요?','콘텐츠 탭에서 코너 옆 "＋ 1편 만들기"를 누르면 됩니다.','board'],
  ['f4','단계,넘기,넘어가,진행','단계는 어떻게 넘겨요?','콘텐츠를 열고 위쪽 단계(기획, 대본, 촬영·편집, 올림)를 누르면 넘어가요.','board'],
  ['f5','지웠,삭제,실수로,살리','콘텐츠를 잘못 지웠어요','지운 바로 뒤 아래에 뜨는 "되돌리기"를 누르면 살아나요. 지나갔으면 PD에게 말해 주세요. 지운 것도 보관돼요.','board'],
- ['f6','대본 만들,대본 쓰,대본은 어떻게,대본 어떻게','대본은 어떻게 만들어요?','대본 탭에서 편을 고르고 제목만 적은 뒤 "대본 만들기"를 누르면 장면, 말, 자막, 구도가 한 번에 나와요.','script'],
- ['f7','제목,추천,안 떠올,아이디어','제목이 안 떠올라요','대본 탭의 "제목 추천 받기"를 누르면 제목 5개를 골라 줘요.','script'],
+ ['f6','대본 만들,대본 쓰,대본은 어떻게,대본 어떻게','대본은 어떻게 만들어요?','대본 탭에서 편을 고르고 "제목 고르기"에서 제목을 고르거나 직접 적은 뒤 "대본 만들기"를 누르면 장면, 말, 자막, 구도가 한 번에 나와요.','script'],
+ ['f7','제목,추천,안 떠올,아이디어','제목이 안 떠올라요','대본 탭 맨 위 "제목 고르기"에서 후보를 골라요. 더 보고 싶으면 "제목 추천 받기"로 5개를 더 받아요.','script'],
  ['f8','노란,표시,예시 문장,확인 필요','노란 표시는 뭐예요?','예시 문장이거나 사실 확인이 필요한 곳이에요. "고치기"를 눌러 내 말로 바꿔 주세요.','script'],
  ['f9','고치,수정,내 말로','대본을 고치고 싶어요','대본 아래 "고치기"를 누르면 칸마다 바로 고칠 수 있고 저절로 저장돼요.','script'],
  ['f10','되돌,이전 대본,예전 대본','예전 대본으로 돌아갈 수 있어요?','다시 만들어도 이전 대본은 보관돼요. 대본 화면의 "이전 대본으로 되돌리기"를 누르세요.','script'],
@@ -2436,13 +2588,15 @@ var FAQ=[
  ['f41','자막,글씨,자막 길이,자막 몇 자,16자,자막 줄,자막 똑같이,말이랑 자막,자막 복사','자막은 어떻게 넣어요?','한 줄 16자 안팎, 1~2줄이에요. 긴 문장을 통째로 옮기지 않고, 짧게 끊어 말을 따라가거나 핵심 낱말만 남겨요(대본 위 "자막 방식" 칸). 숫자와 단위는 한 줄에 두고, 소리를 꺼도 뜻이 통하면 돼요.','how:6'],
  ['f42','마무리,끝에,끝날,저장 부탁,댓글 부탁,끝 부탁,공유 부탁,팔로우','마무리는 어떻게 해요?','끝 부탁은 한 편에 하나만 크게 하고 2초 넘게 멈춰요.\n저장: 따라 할 방법이 있는 편 · 공유: 같이 볼 사람이 떠오르는 정보 편 · 댓글: 경험을 묻는 후기 편 · 자료 받기(PDF·파일): 정리한 파일이 있을 때 · 팔로우(다음 편): 이어지는 편이 있을 때.','how:6'],
  ['f92','부정적,부정,맛없,별로,솔직히 별로,욕 먹,싫은 소리,안 좋다고','부정적으로 써도 돼요?','네, 조금은 좋아요. '+F3X.NEG.split('\n').join(' '),'script'],
+ ['f95','제목 고르기,제목 추천,제목 후보,자극,제목이 평범,표지 글,표지,썸네일 글','제목은 어떻게 정해요?','대본 탭 맨 위 "제목 고르기"에서 유형이 다른 후보를 보고 "이 제목으로"를 눌러요. 제목엔 답을 숨기고, 효능은 물음표로만 써요. "이전 제목으로 되돌리기"로 처음 제목에 돌아가요.','script'],
+ ['f96','보는 사람 마음,심리,왜 볼까,클릭,공유하고 싶,저장하고 싶','보는 사람 마음은 뭐예요?','멈춤·누름, 끝까지 봄, 저장, 공유, 댓글 다섯 가지를 기획 전에 물어보는 거예요. 대본과 기획 칸에서 "보는 사람 마음"을 펼쳐 봐요.','script'],
  ['f93','세 형태,세 가지 형태,세 버전,꿀팁 버전,후기 버전,재료 정보 버전,형태 바꾸','대본을 다른 형태로 써 볼 수 있어요?','대본 화면의 "세 형태로 써 보기"를 누르면 꿀팁 · 재료 정보 · 후기를 나란히 봐요. 고르면 지금 대본은 보관되고 "이전 대본으로 되돌리기"로 돌아가요.','script'],
  ['f43','몇 초,길이,몇 분','몇 초로 만들어요?','처음에는 20~30초로 짧게 만들어요. 대본 위에 장면 초를 더한 숫자가 나와요.','script'],
  ['f44','배경음악과 효과음,음악이랑 효과음,음악과 효과음,배경음악,브금','배경음악과 효과음은요?','배경음악은 목소리가 또렷이 들릴 만큼 작게, 효과음은 대본에 적은 곳만 넣어요.','how:6'],
  ['f45','말 없이,목소리 없이,자막만','말을 꼭 넣어야 하나요?','아니요. 개그나 브이로그는 자막만으로도 돼요. 대본의 말 칸을 비우고 자막만 채우세요.','how:9'],
  ['f46','편집,컷 자르','편집은 어떤 순서로 해요?','쓸 컷 고르기, 대본 순서로 놓기, 목소리, 자막, 효과음, 음악 순서예요.','how:7'],
  ['f47','편집 앱,무슨 앱,캡컷,프로그램','편집은 무엇으로 해요?','인스타그램 안 편집이나 무료 편집 앱이면 충분해요. 자막과 컷 자르기만 되면 돼요.','how:9'],
- ['f48','표지,썸네일,커버','표지는 어떻게 해요?','표지에 제목을 크게 넣어요.','how:7'],
+ ['f48','표지,썸네일,커버','표지는 어떻게 해요?','"제목 고르기"에서 고른 표지 글 두 줄을 표지에 크게 넣어요. 대본 맨 위에서 고칠 수 있어요.','how:7'],
  ['f49','해시태그','해시태그는 몇 개 달아요?','3~5개만, 주제에 딱 맞는 것으로 달아요.','how:8'],
  ['f50','캡션,글 첫 줄,본문','올릴 때 글은 어떻게 써요?','글 첫 줄에 저장하거나 공유할 이유를 써요.','how:8'],
  ['f51','올린 뒤,올리고 나서,댓글 답','올린 뒤에는 뭐 해요?','올리고 한 시간 동안 댓글에 답하고, 7일 뒤 숫자와 배운 점을 적어요.','how:8'],
@@ -2975,6 +3129,8 @@ function chkNew(first){if(!VER||!window.fetch||document.getElementById('newv'))r
 chkNew(true);setInterval(chkNew,600000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chkNew()});
 /* 판 표시를 누르면 최근 판에서 바뀐 것과 쓰는 순서. 판을 올릴 때 이 목록 맨 위에 한 덩어리를 더한다 (v:'이번 판'은 올릴 때 판 글자로 바꾼다) */
 var VERLOG=[
+ {v:'11/30 21:24',add:['대본 탭 맨 위에 "제목 고르기"가 생겼어요: 유형이 다른 제목 후보를 보고 골라요','처음 셋은 추천 · 화제("난리 난") · 순위("TOP 3")나 검증 질문("진짜 효과 있을까?")이에요','후보마다 표지 글 두 줄, "왜 눌러 보나", 확인할 것이 붙어요','고르면 편 제목과 표지 글이 바뀌고, "이전 제목으로 되돌리기"로 돌아가요','점검이 제목 기준도 봐요. 지킨 기준은 "통과한 것"에 있어요','"보는 사람 마음" 다섯 물음을 대본과 기획에서 펼쳐 봐요','제목이 없는 편은 틀과 예시가 나와요','앱에 있던 편 다섯 개에 후보를 넣었고, 1편 주스는 추천 제목으로 바꿔 뒀어요'],
+  use:['대본 탭에서 편을 열어요','"제목 고르기"에서 후보를 보고, 더 보려면 "더 보기"','마음에 드는 후보에서 "이 제목으로"','대본 맨 위 표지 글을 내 말로 고쳐요','점검 줄과 "보는 사람 마음"을 보고 다듬어요']},
  {v:'11/30 19:45',add:['대본을 세 형태로 써 볼 수 있어요: 꿀팁 · 재료 정보 · 후기 ("세 형태로 써 보기")','앱에 있던 편 다섯 개에 세 형태 초안을 미리 넣어 뒀어요','말투 기준: 부정은 조금만, 내 입맛으로, 뒤에 "이렇게 바꿨어요". 어긋나면 점검이 알려 줘요','끝 부탁을 편마다 골라요: 저장 · 공유 · 댓글 · 자료 받기 · 팔로우','캡션 초안 칸이 생겼어요 (읽고 복사)','판 표시를 누르면 이 창이 떠요'],
   use:['대본 탭에서 편을 열어요','"세 형태로 써 보기"를 눌러 카드 세 장을 봐요','마음에 드는 카드에서 "이 대본으로 쓰기"','〔채울 곳〕을 내 말로 채우고 끝 부탁을 골라요','캡션 초안을 복사해요. 마음에 안 들면 "이전 대본으로 되돌리기"']},
  {v:'11/29 22:04',add:['대본 말투를 "~요"로 맞췄어요','대본 위에 나레이션 · 영상 시간이 보여요','보이는 대본 다섯 편을 새 틀로 바꿨어요 (되돌리기 가능)'],
