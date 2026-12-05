@@ -163,11 +163,11 @@ summary{cursor:pointer;font-weight:600;color:var(--acc);font-size:16px;min-heigh
 .acct{color:var(--ink);font-size:20px}.cc{font-size:17px;font-weight:600}.feat{display:flex;flex-wrap:wrap;gap:6px}.feat span{background:var(--soft);border-radius:999px;padding:4px 12px;font-size:15px}.feat span.todo{background:var(--warnbg);color:var(--warn);font-weight:600}
 .lnk{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--acc);cursor:pointer;font-size:16px}
 .ovg{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px}.ovg .panel{margin:0;display:grid;gap:10px;align-content:start}.ovg h3{margin:12px 0 0;font-size:19px}
-.sum.s3{grid-template-columns:repeat(3,1fr)}
+.sum.s3{grid-template-columns:repeat(3,1fr)}.sum.s4{grid-template-columns:repeat(4,1fr)}.rcface .fcnt{display:inline-flex;gap:8px;flex:none;white-space:nowrap}.sec.sub2{margin:12px 0 10px;padding-top:0;border-top:0}.sec.sub2 h3{margin:0;font-size:19px;color:var(--sub)}
 .brow{display:grid;grid-template-columns:110px 1fr 36px;gap:10px;align-items:center;font-size:17px}.brow b{text-align:right}.brow small{grid-column:2/4;color:var(--sub);font-size:15px;margin-top:-6px}.bbar{background:var(--soft);border-radius:999px;height:14px;overflow:hidden}.bbar i{display:block;height:100%;background:var(--acc);border-radius:999px}
 .orow{display:grid;grid-template-columns:auto auto 1fr;gap:10px;align-items:baseline;text-align:left;background:var(--soft);border:0;border-radius:12px;padding:10px 12px;font:inherit;cursor:pointer}.orow span{color:var(--ok);font-weight:700}.orow small{color:var(--sub);font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:6px}.fgrid div{background:var(--soft);border-radius:12px;padding:10px 12px}.fgrid small{display:block;color:var(--sub);font-size:15px}.fgrid b{font-size:17px}.fgrid b.empty0{color:var(--sub);font-weight:400}
-@media(max-width:700px){.ovg{grid-template-columns:1fr}.seg button{padding:8px 12px;font-size:17px}.sum.s3 b{font-size:24px}}
+@media(max-width:700px){.ovg{grid-template-columns:1fr}.seg button{padding:8px 12px;font-size:17px}.sum.s3 b{font-size:24px}.sum.s4{grid-template-columns:repeat(2,1fr)}.sum.s4 b{font-size:24px}}
 body.home #chSel,body.home .tabs,body.home header [data-act=addCh]{display:none!important}
 .sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0 8px}.sum div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px}.sum small{display:block;color:var(--sub);font-size:15px}.sum b{font-size:30px;font-weight:700}.sum b.warn{color:var(--warn)}
 .card.pg{cursor:pointer}.card.pg:hover{border-color:var(--acc)}.pgo{color:var(--acc);font-weight:600;font-size:17px}
@@ -460,7 +460,7 @@ body.askon #askFab{display:none}
 </header>
 <div id="login" hidden><form id="lgForm" class="lgbox"><h1 id="lgTitle">인스타그램 기획</h1><p id="lgSet" hidden>처음 시작합니다. 쓰실 이름과 비밀번호를 지금 정해 주세요. 이 사람이 관리자가 됩니다.</p><label id="lgNameL">이름<input id="lgName" autocomplete="username" required></label><label><span id="lgPwL">비밀번호</span><input id="lgPw" type="password" autocomplete="current-password" required></label><label id="lgPw2L" hidden>비밀번호 한 번 더<input id="lgPw2" type="password" autocomplete="new-password"></label><label class="lgkeep"><input type="checkbox" id="lgKeep"><span>이 기기에서 로그인 유지 (30일)</span></label><p class="lghint">체크하지 않으면 창을 닫을 때 로그아웃됩니다. 여럿이 쓰는 컴퓨터에서는 체크하지 마세요.</p><p id="lgErr" role="alert"></p><button class="btn pri" id="lgBtn">들어가기</button><button type="button" class="btn" id="lgMode">관리자로 들어가기</button></form></div>
 <div class="wrap"><div id="msg"></div><div id="toast"><span id="toastT"></span><button data-act="undo">되돌리기</button></div><div id="app"><div class="empty" style="margin-top:24px">불러오는 중입니다</div></div></div>
-<footer class="ver" id="ver" data-v="1205-1831">판 12/05 18:31</footer>
+<footer class="ver" id="ver" data-v="1205-1946">판 12/05 19:46</footer>
 <button id="askFab" data-act="askOpen" aria-label="물어보기">묻기</button><div id="ask" hidden role="dialog" aria-label="물어보기"></div>
 
 <script>/*F3X-START*/
@@ -1069,7 +1069,7 @@ function findPanel(){
   if(S.ro)return '';var w=findAsks().filter(function(a){return a.status!=='done'}).length;
   return '<div class="panel fdptr"><div><b>참고할 채널이나 영상이 더 필요하면</b><div class="hs">키워드나 내용을 적으면 Claude가 찾아 줍니다.'+(w?' 지금 찾는 중 '+w+'건.':'')+'</div></div><button class="btn pri" data-tab="find">레퍼런스 찾기</button></div>';
 }
-function findSug(){var o=[];corners().slice(0,4).forEach(function(x){x=x.replace(/\(.*?\)/g,'').trim();if(x)o.push(x+' 잘하는 계정')});o.push('팔로워는 적은데 조회수가 높은 계정','얼굴 없이 찍는 계정');return o.slice(0,6)}
+function findSug(){var o=['얼굴 없이 찍는 계정'];corners().slice(0,4).forEach(function(x){x=x.replace(/\(.*?\)/g,'').trim();if(x)o.push(x+' 잘하는 계정')});o.push('팔로워는 적은데 조회수가 높은 계정');return o.slice(0,6)}
 function findCard(a,cs,cm){
   var r=a.res||{},done=a.status==='done',tl=String(a.text||'').split('\n'),t=tl[0],tc=tl.slice(1).join(' / '),q=encodeURIComponent(t||curConcept().l3||curConcept().one||'');
   var fc=cs.filter(function(c){return c.from===a.id}),fv=S.refs.filter(function(v){return v.ch===S.ch&&v.from===a.id});
@@ -1093,7 +1093,7 @@ function finder(){
     h+='<div class="panel fdbox"><label for="fdIn">무엇을 찾을까요?</label><textarea id="fdIn" placeholder="예: 얼굴 없이 손만 나오는 임신 준비 계정\n예: 주스 만드는 릴스 중에 조회수 높은 것">'+esc(S.fdText||'')+'</textarea>';
     h+='<div class="fdsug">'+findSug().map(function(x){return '<button class="chip" data-act="fdSug" data-v="'+esc(x)+'">'+esc(x)+'</button>'}).join('')+'</div>';
     h+='<button class="btn pri mkgo" data-act="fdAsk">찾아 달라고 하기</button>';
-    h+='<div class="fdhow"><div>팔로워보다 평균 조회가 10배 넘는 곳을 먼저 찾습니다.</div><div>찾은 곳은 여기와 "레퍼런스"에 같이 들어갑니다.</div><div>'+ASK_WHEN+'.'+(S.role==='pd'?' 급하면 Claude 대화에 "레퍼런스 찾아 줘"라고 하면 바로 찾습니다. 인스타그램을 직접 열어 숫자를 확인하기 때문에 PC의 Claude 앱이 켜져 있을 때만 찾을 수 있습니다.':'')+'</div>'+(c.l3||c.one?'<div>비워 두고 누르면 이 크리에이터의 자리("'+esc(c.l3||c.one)+'")에 맞춰 찾습니다.</div>':'')+'</div></div>';
+    h+='<div class="fdhow"><div>얼굴이 안 나오는 채널 가운데, 팔로워보다 평균 조회가 10배 넘는 곳을 먼저 찾습니다.</div><div>찾은 곳은 여기와 "레퍼런스"에 같이 들어갑니다.</div><div>'+ASK_WHEN+'.'+(S.role==='pd'?' 급하면 Claude 대화에 "레퍼런스 찾아 줘"라고 하면 바로 찾습니다. 인스타그램을 직접 열어 숫자를 확인하기 때문에 PC의 Claude 앱이 켜져 있을 때만 찾을 수 있습니다.':'')+'</div>'+(c.l3||c.one?'<div>비워 두고 누르면 이 크리에이터의 자리("'+esc(c.l3||c.one)+'")에 맞춰 찾습니다.</div>':'')+'</div></div>';
   }
   h+='<div class="fdl">'+(fs.length?fs.map(function(a){return findCard(a,cs,cm)}).join(''):'<div class="empty">아직 찾아 달라고 한 것이 없습니다.<br>'+(S.ro?'':'키워드나 내용을 적고 "찾아 달라고 하기"를 눌러 주세요.')+'</div>')+'</div>';
   return h+'</div>';
@@ -2435,6 +2435,9 @@ function acctAct(a,d){
 /* ---------- 레퍼런스: 채널 / 콘텐츠 / 한눈에 ---------- */
 var RCATS=['같은 분야','가까운 분야','형식만 참고'];
 var RFACE=['얼굴 나옴','얼굴 없음','손·물건만','목소리만'];
+/* 누가 나오나 → 0 얼굴 없음(손·물건만 · 목소리만 포함) · 1 얼굴 나옴 · 2 아직 안 적음. 레퍼런스는 얼굴 없는 채널을 먼저 본다 */
+function faceRank(c){var f=String((c&&c.face)||'').trim();if(!f)return 2;if(/나옴|나와|나오/.test(f)&&!/안 ?나|없/.test(f))return 1;return 0}
+var FACEG=[[0,'얼굴 없는 채널',''],[1,'얼굴 나오는 채널','참고'],[2,'누가 나오는지 아직 안 적은 곳','']];
 function akey(a){return String(a||'').replace(/^@/,'').trim().toLowerCase()}
 function rcList(){var m={},out=[];
   S.rchs.filter(function(c){return c.ch===S.ch}).forEach(function(c){var k=akey(c.account);if(!k||m[k])return;m[k]=Object.assign({key:k,vids:[]},c);out.push(m[k])});
@@ -2463,8 +2466,10 @@ function rcCard(c){var top=c.vids.slice().sort(function(a,b){return num(b.views)
     (c.take?'<div class="row"><span>가져올 점</span><div><b>'+esc(c.take)+'</b></div></div>':'')+
     '<div class="meta"><span>콘텐츠 '+c.vids.length+'개</span>'+(top&&top.video?'<span>· 대표 「'+esc(String(top.video||'').slice(0,22))+'」</span>':'')+'</div></div>'}
 function rcGrid(cs){var h='';
-  RCATS.concat(['']).forEach(function(cat){var g=cs.filter(function(c){return cat?c.cat===cat:RCATS.indexOf(c.cat)<0});if(!g.length)return;
-    h+='<div class="sec"><h2 class="h1">'+esc(cat||'분류 전')+'</h2><span class="badge">'+g.length+'곳</span><span class="badge ok">10배 통과 '+g.filter(function(c){return c.x>=10}).length+'</span></div><div class="grid">'+g.map(rcCard).join('')+'</div>'});
+  FACEG.forEach(function(fg){var fc=cs.filter(function(c){return faceRank(c)===fg[0]});if(!fc.length)return;
+    h+='<div class="sec rcface" data-face="'+fg[0]+'"><h2 class="h1">'+fg[1]+'</h2><span class="fcnt"><span class="badge'+(fg[0]?'':' ok')+'">'+fc.length+'곳</span>'+(fg[2]?'<span class="badge">'+fg[2]+'</span>':'')+'</span></div>';
+    RCATS.concat(['']).forEach(function(cat){var g=fc.filter(function(c){return cat?c.cat===cat:RCATS.indexOf(c.cat)<0});if(!g.length)return;
+      h+='<div class="sec sub2"><h3>'+esc(cat||'분류 전')+' · '+g.length+'곳</h3>'+(function(n){return n?'<span class="badge ok">10배 통과 '+n+'</span>':''})(g.filter(function(c){return c.x>=10}).length)+'</div><div class="grid">'+g.map(rcCard).join('')+'</div>'})});
   return h}
 /* 레퍼런스 편집 칸: 자막 · 음악 · 효과음 · 컷 (비어 있으면 접힌 한 줄만) */
 var REFE=[['eSub','자막','예: 흰 글씨, 가운데 위, 한 줄'],['eMusic','음악','예: 잔잔한 피아노, 작게'],['eSfx','효과음','예: 장면 바뀔 때 톡'],['eCut','컷','예: 2~3초마다']];
@@ -2474,7 +2479,7 @@ function refEdit(v){var has=REFE.filter(function(f){return String(v[f[0]]||'').t
   if(S.ro)return rows;
   return rows+'<details class="rfe"><summary>'+(has.length?'편집 고치기':'편집 적기')+'</summary>'+form+'</details>'}
 function ctCard(v,c){var x=vx(v,c),u=safeUrl(v.url);
-  return '<div class="card"><div class="meta">'+(v.form?'<span class="badge acc">'+esc(v.form)+'</span>':'')+'<button class="lnk" data-act="rcOpen" data-k="'+esc(akey(v.account))+'">@'+esc(v.account)+'</button>'+(x>=2?'<span class="badge warn">평균의 '+x+'배</span>':'')+'</div>'+
+  return '<div class="card"><div class="meta">'+(v.form?'<span class="badge acc">'+esc(v.form)+'</span>':'')+'<button class="lnk" data-act="rcOpen" data-k="'+esc(akey(v.account))+'">@'+esc(v.account)+'</button>'+(c&&c.face?'<span class="badge">'+esc(c.face)+'</span>':'')+(x>=2?'<span class="badge warn">평균의 '+x+'배</span>':'')+'</div>'+
     '<h3>'+esc(v.video||'제목 없음')+'</h3><div class="meta"><span>조회 <b style="color:var(--acc)">'+(num(v.views)?fmt(num(v.views)):'-')+'</b></span></div>'+
     (v.hook?'<div class="row"><span>첫 3초</span><div>'+esc(v.hook)+'</div></div>':'')+
     (v.learn?'<div class="row"><span>가져올 점</span><div><b>'+esc(v.learn)+'</b></div></div>':'')+
@@ -2483,12 +2488,12 @@ function ctCard(v,c){var x=vx(v,c),u=safeUrl(v.url);
     refEdit(v)+'<div class="meta">'+(u?'<a class="btn sm" href="'+esc(u)+'" target="_blank" rel="noopener">영상 열기</a>':'')+(S.ro?'':'<button class="btn sm" data-refedit="'+esc(v.id)+'">고치기</button>')+'</div></div>'}
 function ctGrid(vs,cs){var cm={};cs.forEach(function(c){cm[c.key]=c});var used={};vs.forEach(function(v){used[v.form||'']=1});var h='';
   FORMS.concat(Object.keys(used).filter(function(f){return f&&FORMS.indexOf(f)<0}),['']).forEach(function(f){var g=vs.filter(function(v){return (v.form||'')===f});if(!g.length)return;
-    g.sort(function(a,b){return vx(b,cm[akey(b.account)])-vx(a,cm[akey(a.account)])});
+    g.sort(function(a,b){var ca=cm[akey(a.account)],cb=cm[akey(b.account)];return (ca?faceRank(ca):3)-(cb?faceRank(cb):3)||vx(b,cb)-vx(a,ca)});
     h+='<div class="sec"><h2 class="h1">'+esc(f||'유형 미정')+'</h2><span class="badge">'+g.length+'개</span></div><div class="grid">'+g.map(function(v){return ctCard(v,cm[akey(v.account)])}).join('')+'</div>'});
   return h}
 function refOver(cs,vs){var cm={};cs.forEach(function(c){cm[c.key]=c});
   var pass=cs.filter(function(c){return c.x>=10}),cats=tally(cs.map(function(c){return c.cat||'분류 전'})),forms=tally(vs.map(function(v){return v.form||'유형 미정'}));
-  var h='<div class="ovg"><div class="panel"><h2>채널 특징</h2><div class="sum s3"><div><small>채널</small><b>'+cs.length+'</b></div><div><small>10배 통과</small><b>'+pass.length+'</b></div><div><small>특징 적은 곳</small><b>'+cs.filter(function(c){return c.face||c.tone}).length+'</b></div></div>';
+  var h='<div class="ovg"><div class="panel"><h2>채널 특징</h2><div class="sum s4"><div><small>채널</small><b>'+cs.length+'</b></div><div><small>얼굴 없는 곳</small><b>'+cs.filter(function(c){return faceRank(c)===0}).length+'</b></div><div><small>10배 통과</small><b>'+pass.length+'</b></div><div><small>특징 적은 곳</small><b>'+cs.filter(function(c){return c.face||c.tone}).length+'</b></div></div>';
   h+='<h3>분류</h3>'+cats.map(function(t){return barRow(t[0],t[1],cs.length)}).join('');
   var fc=tally(cs.map(function(c){return c.face})),tn=tally(cs.map(function(c){return c.tone}));
   h+='<h3>잘되는 채널의 공통점</h3>'+(fc.length||tn.length?'<div class="feat">'+fc.concat(tn).slice(0,8).map(function(t){return '<span>'+esc(t[0])+' <b>'+t[1]+'</b></span>'}).join('')+'</div>':'<p class="guide">채널마다 \'누가 나오나 · 말투\'를 적으면 여기에 모입니다.</p>');
@@ -3025,7 +3030,7 @@ var FAQ=[
  ['f16','이름표,첫 문장','"모든 영상 첫 문장"은 뭐예요?','모든 영상을 여는 한 문장이에요. 정해 두고 첫 3초에 씁니다.','concept:0'],
  ['f17','팔로워,목표 팔로워,숫자 적','팔로워 숫자는 어디에 적어요?','크리에이터 화면 "숫자"에 지금 팔로워와 목표 팔로워를 적어요.','concept:3'],
  ['f18','레퍼런스 찾기,찾아 달라,참고 채널','레퍼런스 찾기는 어떻게 해요?','레퍼런스 찾기 탭에 키워드를 적고 "찾아 달라고 하기"를 누르면 Claude가 찾아서 올려요.','find'],
- ['f19','10배,통과,미달,배수','"10배 통과"는 뭐예요?','평균 조회가 팔로워의 10배를 넘는 곳이에요. 작은 계정인데 내용 덕에 잘된 곳이라 따라 하기 좋아요.','find'],
+ ['f19','10배,통과,미달,배수','"10배 통과"는 뭐예요?','평균 조회가 팔로워의 10배를 넘는 곳이에요. 작은 계정인데 내용 덕에 잘된 곳이라 따라 하기 좋아요. 얼굴이 안 나오는 채널을 먼저 봐요.','find'],
  ['f20','언제,기다,찾는 중','찾아 달라고 하면 언제 와요?',ASK_WHEN+'. 정해진 시간은 없어요.','find'],
  ['f21','레퍼런스 넣,직접 넣,레퍼런스 추가,인플루언서 추가','레퍼런스는 어떻게 넣어요?','레퍼런스 탭에서 "콘텐츠 추가"나 "인플루언서 추가"로 링크와 숫자를 넣어요.','refs'],
  ['f22','내 계정,계정 분석,분석','내 계정 분석은 어떻게 받아요?','계정 분석에 내 인스타 아이디를 올리면 잘된 점과 아쉬운 점을 분석해 드려요.','acct'],
@@ -3036,7 +3041,7 @@ var FAQ=[
  ['f27','휴대폰,폰에서,모바일','휴대폰에서도 써요?','같은 주소를 휴대폰에서 열면 그대로 써요. 내용은 PD와 같이 보여요.','none'],
  ['f28','기획,소재,무엇을 찍,뭘 찍','콘텐츠 기획은 어떻게 해요?','코너 하나를 고르고, 잘된 레퍼런스의 첫 3초를 본 뒤, 내 이야기 한 가지로 제목을 정해요.','board'],
  ['f29','타깃,누가 보,시청자','누가 볼지 어떻게 정해요?','가장 좁힌 한 사람을 정해요. 크리에이터 화면 "누가 보나"에 적어요.','concept:1'],
- ['f30','잘되는,인기,조회수 높,터지','잘되는 주제는 어떻게 알아요?','레퍼런스에서 팔로워의 10배를 넘은 영상의 첫 3초와 주제를 따라 해 보세요.','refs'],
+ ['f30','잘되는,인기,조회수 높,터지','잘되는 주제는 어떻게 알아요?','레퍼런스에서 얼굴 없는 채널 가운데 팔로워의 10배를 넘은 영상의 첫 3초와 주제를 따라 해 보세요.','refs'],
  ['f31','자주,주기,몇 번 올','얼마나 자주 올려요?','처음에는 한 주 2~3편을 꾸준히가 좋아요. 정한 숫자는 크리에이터 화면에 적어요.','concept:2'],
  ['f32','구도,앵글,각도','구도는 어떻게 잡아요?','구도는 7가지만 쓰면 돼요. 대본 장면마다 어떤 구도인지 적혀 있어요.','how:1'],
  ['f33','조명,밝게,어둡,빛,그림자','어둡게 나와요. 조명은요?','창가에서 창을 옆에 두고 찍어요. 형광등 바로 아래는 피해요.','how:2'],
@@ -3102,7 +3107,7 @@ var FAQ=[
 ];
 var SUGQ={home:['@week','f1','f28','f3'],board:['@week','f3','f4','f24'],script:['@polish','@shots','f6','f40'],how:['@shots','f32','f33','f34'],concept:['f14','f15','f29','f16'],find:['@find','f18','f19','f20'],refs:['@find','f21','f19','f30'],acct:['f22','f30','f24','f31'],item:['@polish','@shots','f23','f6'],people:['f54','f55','f56','f57'],sugg:['f57','f54','f55','f56']};
 var GOT={home:'오늘',board:'콘텐츠',script:'대본',how:'찍는 법',concept:'크리에이터',find:'레퍼런스 찾기',refs:'레퍼런스',acct:'계정 분석',people:'관리 화면',sugg:'건의함'};
-var FIND_COND='조건: 서로 다른 계정 10곳 이상 · 10배 기준(릴스 12편 가운데 값이 팔로워의 10배 이상) 통과와 미달을 나눠 표시 · 이미 있는 계정 제외 · 하나마다 "우리 채널에 쓰는 법" 한 줄';
+var FIND_COND='조건: 얼굴 없는 채널 먼저(얼굴 나오는 곳은 참고로 따로 표시) · 서로 다른 계정 10곳 이상 · 10배 기준(릴스 12편 가운데 값이 팔로워의 10배 이상) 통과와 미달을 나눠 표시 · 이미 있는 계정 제외 · 하나마다 "우리 채널에 쓰는 법" 한 줄';
 function findText(kw){var have={};S.rchs.concat(S.refs).forEach(function(r){if(r.ch===S.ch&&r.account)have['@'+String(r.account).replace(/^@/,'')]=1});
   var ex=Object.keys(have).slice(0,40);return String(kw||'').trim()+'\n'+FIND_COND+(ex.length?'\n이미 있는 계정: '+ex.join(', '):'')}
 function faqBy(id){return FAQ.filter(function(f){return f[0]===id})[0]}
@@ -3603,6 +3608,8 @@ function chkNew(first){if(!VER||!window.fetch||document.getElementById('newv'))r
 chkNew(true);setInterval(chkNew,600000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chkNew()});
 /* 판 표시를 누르면 최근 판에서 바뀐 것과 쓰는 순서. 판을 올릴 때 이 목록 맨 위에 한 덩어리를 더한다 (v:'이번 판'은 올릴 때 판 글자로 바꾼다) */
 var VERLOG=[
+ {v:'12/05 19:46',add:['레퍼런스 목록이 "얼굴 없는 채널", "얼굴 나오는 채널 · 참고", "누가 나오는지 아직 안 적은 곳" 순서로 나뉘어 보입니다.','"한눈에"에 얼굴 없는 곳 수가 나옵니다.','레퍼런스 찾기는 얼굴이 안 나오는 채널 가운데 평균 조회가 팔로워의 10배 넘는 곳을 먼저 찾습니다.','새 채널 13곳을 넣었습니다(10배 통과 10곳, 미달 3곳). 얼굴이 나오는지 확실하지 않은 2곳은 "아직 안 적은 곳"에 있습니다.','비어 있던 13곳의 "누가 나오나"를 채웠습니다.'],
+  use:['레퍼런스·분석을 엽니다.','채널별 맨 위 "얼굴 없는 채널"부터 봅니다.','카드를 눌러 "가져올 점"을 봅니다.','더 필요하면 "레퍼런스 찾기"에 적고 Claude 대화에 "레퍼런스 찾아 줘"라고 말합니다.']},
  {v:'12/05 18:31',add:['대본 탭 맨 위에 "지금 할 일" 하나. 제목 고르기, 내 말로 바꿀 곳, 찍으러 가기 순서로 바뀝니다.','"다음 곳 고치기 ›"로 빈칸과 예시 문장을 그 자리에서 하나씩 고칩니다.','다섯 편 모두 제목을 고르면 대본 전체가 그 제목에 맞게 바뀝니다(네 편에 대본 23개 추가).','근거 12개와 조심할 점 4개 추가(한국 공식 자료 포함). 근거 상자에 "빼기".','휴대폰: 작은 "묻기" 단추, ≡ 메뉴, 두 줄 탭.','쿠팡 고지 문장과 넣는 자리 안내.','새 편은 제목을 적어야 저장됩니다. 촬영 목록에 "말 먼저 채우기". 관리 화면은 크리에이터 목록이 맨 위.'],
   use:['대본 탭에서 편을 고릅니다.','"지금 할 일"의 제목 카드에서 "이 제목 보기"를 눌러 대본이 어떻게 바뀌는지 봅니다.','마음에 들면 "이 제목으로 확정", 지금 제목이 좋으면 "지금 제목 그대로 쓸게요".','"다음 곳 고치기 ›"로 빈칸과 예시를 내 말로 바꿉니다.','"찍으러 가기"를 눌러 촬영 목록대로 찍습니다.']},
  {v:'12/01 15:40',add:["대본에 나온 재료 옆에 '이래서 좋아요 · 근거'가 붙어요 (출처와 근거 세기)","'말에 넣기'로 그 문장을 대본 말에 넣고, 아니면 '필요 없어요'",'필요 없다고 자주 하는 형태에서는 처음부터 접어 둬요'],
