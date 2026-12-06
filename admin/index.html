@@ -6,9 +6,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F5F2;--paper:#fff;--ink:#22262B;--sub:#666D78;--line:#E1E3E7;--line2:#C9CDD4;--acc:#2456D6;--accbg:#EEF3FF;--ok:#0B7A4B;--okbg:#E6F5EC;--warn:#9A5B00;--warnbg:#FFF6DF;--bad:#B42318;--soft:#F1F2F4;--fl:#C9CDD4;--sk:#F4C9A4;--skd:#9B5E34;--sv:#7B8FB8;--wd:#E2C29C;--ph:#3A4150}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA}}
-:root[data-theme="dark"]{--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA}
+:root{--bg:#F5F5F2;--paper:#fff;--ink:#22262B;--sub:#666D78;--line:#E1E3E7;--line2:#C9CDD4;--acc:#2456D6;--accbg:#EEF3FF;--ok:#0B7A4B;--okbg:#E6F5EC;--warn:#9A5B00;--warnbg:#FFF6DF;--bad:#B42318;--soft:#F1F2F4;--fl:#C9CDD4;--sk:#F4C9A4;--skd:#9B5E34;--sv:#7B8FB8;--wd:#E2C29C;--ph:#3A4150;--mk:#3B2F8C}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA;--mk:#F3E7FF}}
+:root[data-theme="dark"]{--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA;--mk:#F3E7FF}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:18px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -455,6 +455,7 @@ button.shlnk{background:none;border:0;padding:2px 2px;margin:0;font:inherit;colo
 #shotBox{position:fixed;inset:0;z-index:210;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px}
 .shpw{background:var(--paper);color:var(--ink);border-radius:16px;width:100%;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;padding:20px 22px;display:grid;gap:14px;box-sizing:border-box}
 .shpw h2{margin:0;font-size:24px}.shpw{container-type:inline-size}.shpw .shpic{--shh:min(280px,calc((100cqw - 38px)/1.5625),calc(100cqw - 148px));background:var(--soft);border-radius:12px;padding:12px}.shpw .shhow{font-size:18px;line-height:1.55}.shpw [data-shotx]{justify-self:end;min-width:120px}
+.shmk{display:none}.mkon .shps .shmk{display:inline}.shmkbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.shmkbar .btn{min-height:44px}.shsitt{display:none}@media(max-width:700px){.shsit>span{display:none}.shsitt{display:block;width:100%;text-align:left;font:inherit;font-size:17px;line-height:1.35;font-weight:600;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);cursor:pointer}.shsitt>i{font-style:normal;color:var(--sub)}.shsitt>em{font-style:normal;font-weight:500;color:var(--sub);min-width:0}.shsit:not(.open) .shsb{display:none}}.shmkn{display:none;font-size:16px;line-height:1.5;color:var(--sub)}.mkon .shmkn{display:block}.shsit{display:grid;gap:8px;margin:4px 0 2px}.shsit>span{font-size:17px;color:var(--sub)}.shsb{display:flex;flex-wrap:wrap;gap:8px}.shsb button{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;border-radius:22px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);cursor:pointer}.shsb button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--paper)}.shc.shhit{border:3px solid var(--acc);background:var(--accbg);scroll-margin:90px}.shvw{display:flex;flex-wrap:wrap;gap:8px}.shvw button{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);cursor:pointer}.shvw button[aria-pressed=true]{border:2px solid var(--acc);color:var(--acc);font-weight:700}.shgr{display:grid;gap:6px;margin-top:6px}.shgh{display:flex;gap:12px;align-items:center;padding:6px 2px 2px;border-top:1px solid var(--line)}.shgh svg.shps{width:45px;height:80px;flex:0 0 45px;display:block}.shgh>div{display:grid;gap:2px;min-width:0}.shgh b{font-size:18px}.shgh span{font-size:16px;color:var(--sub)}.shpre{margin:0 0 14px;max-width:900px}.shpre>summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center}.shpre>summary::before{content:'▸';margin-right:10px;color:var(--sub)}.shpre[open]>summary::before{content:'▾'}.shpre ol{margin:8px 0 2px;padding-left:26px;display:grid;gap:8px;font-size:17px;line-height:1.55}
 @media(max-width:480px){#shotBox{padding:10px}.shpw{padding:16px 14px;max-height:calc(100vh - 20px)}}
 </style>
 
@@ -479,7 +480,7 @@ button.shlnk{background:none;border:0;padding:2px 2px;margin:0;font:inherit;colo
 </header>
 <div id="login" hidden><form id="lgForm" class="lgbox"><h1 id="lgTitle">인스타그램 기획</h1><p id="lgSet" hidden>처음 시작합니다. 쓰실 이름과 비밀번호를 지금 정해 주세요. 이 사람이 관리자가 됩니다.</p><label id="lgNameL">이름<input id="lgName" autocomplete="username" required></label><label><span id="lgPwL">비밀번호</span><input id="lgPw" type="password" autocomplete="current-password" required></label><label id="lgPw2L" hidden>비밀번호 한 번 더<input id="lgPw2" type="password" autocomplete="new-password"></label><label class="lgkeep"><input type="checkbox" id="lgKeep"><span>이 기기에서 로그인 유지 (30일)</span></label><p class="lghint">체크하지 않으면 창을 닫을 때 로그아웃됩니다. 여럿이 쓰는 컴퓨터에서는 체크하지 마세요.</p><p id="lgErr" role="alert"></p><button class="btn pri" id="lgBtn">들어가기</button><button type="button" class="btn" id="lgMode">관리자로 들어가기</button></form></div>
 <div class="wrap"><div id="msg"></div><div id="toast"><span id="toastT"></span><button data-act="undo">되돌리기</button></div><div id="app"><div class="empty" style="margin-top:24px">불러오는 중입니다</div></div></div>
-<footer class="ver" id="ver" data-v="1207-0105">판 12/07 01:05</footer>
+<footer class="ver" id="ver" data-v="1207-0214">판 12/07 02:14</footer>
 <button id="askFab" data-act="askOpen" aria-label="물어보기">묻기</button><div id="ask" hidden role="dialog" aria-label="물어보기"></div>
 
 <script>/*F3X-START*/
@@ -1810,20 +1811,36 @@ var SHOTART=[
    +SHA.hand(16,124,20,1.3,14,1)+SHA.hand(74,124,160,1.3,14,1,1))}]
 ];
 var SHN=0;
+/* 가려지는 자리(어림): 화면 칸(5~85, 5~155) 아래쪽 5분의 1 = 인스타 글, 오른쪽 7분의 1 = 단추 줄. 기본은 숨김(.mkon 일 때만) */
+var SHMK='<g class="shmk" clip-path="url(#CLIPID)"><rect x="0" y="125" width="90" height="35" style="fill:var(--mk);fill-opacity:.42"/><rect x="74" y="0" width="16" height="125" style="fill:var(--mk);fill-opacity:.42"/><path d="M5 125H74V5" style="fill:none;stroke:var(--mk);stroke-width:1.6;stroke-dasharray:4 3"/></g>';
+var SHMKN='아래쪽과 오른쪽 가장자리는 인스타 글과 단추에 가려집니다(대략). 자막과 손은 가운데에 둡니다.';
+function shMkBar(){var on=!!S.shmask;return '<div class="shmkbar"><button type="button" class="btn sm" data-shmask aria-pressed="'+on+'">'+(on?'가려지는 자리 숨기기':'가려지는 자리 보기')+'</button></div><div class="shmkn">'+SHMKN+'</div>'}
+/* 이럴 때 이 구도: 상황 → 구도 번호(SHOTS 의 "언제" 글에서) */
+var SHSIT=[['물건을 보여 줄 때',[0,1]],['손으로 하는 일',[0,2]],['첫 3초, 결과를 보여 줄 때',[2]],['걷기, 요리처럼 내가 하는 중',[3]],['장소가 바뀔 때, 마무리',[4]],['검사 결과, 영수증 같은 자료',[5]],['두 손을 다 써야 할 때',[6]]];
+function shSitT(){var si=S.shsit,op=!!S.shsitOpen;return '<i aria-hidden="true">'+(op?'▾':'▸')+'</i> <span>이럴 때 이 구도</span>'+(si!=null&&SHSIT[si]?' <em>· '+SHSIT[si][0]+'</em>':'')}
+function shSitHtml(){var si=S.shsit,op=!!S.shsitOpen;return '<div class="shsit'+(op?' open':'')+'" role="group" aria-label="이럴 때 이 구도"><span>이럴 때 이 구도</span><button type="button" class="shsitt" data-shsitt aria-expanded="'+op+'">'+shSitT()+'</button><div class="shsb">'+SHSIT.map(function(x,i){return '<button type="button" data-shsit="'+i+'" aria-pressed="'+(si===i)+'">'+x[0]+'</button>'}).join('')+'</div></div>'}
 function shotI(n){for(var i=0;i<SHOTS.length;i++)if(SHOTS[i][0]===n)return i;return -1}
 /* k: 0 = 폰 자리(옆에서 본 것), 1 = 화면에 찍히는 모습 */
-function shotArt(i,k){var a=SHOTART[i];if(!a)return '';return k?'<svg class="shps" viewBox="0 0 90 160" aria-hidden="true">'+a[1]().replace(/CLIPID/g,'shclip'+(++SHN))+'</svg>':'<svg class="shpv" viewBox="0 0 160 160" aria-hidden="true">'+a[0]()+'</svg>'}
+function shotArt(i,k){var a=SHOTART[i];if(!a)return '';return k?'<svg class="shps" viewBox="0 0 90 160" aria-hidden="true">'+(a[1]()+SHMK).replace(/CLIPID/g,'shclip'+(++SHN))+'</svg>':'<svg class="shpv" viewBox="0 0 160 160" aria-hidden="true">'+a[0]()+'</svg>'}
 function shotSvg(n){var i=shotI(n);return i<0?'':shotArt(i,1)}
 function shotPic(n){var i=shotI(n);return i<0?'':'<div class="shpic"><figure>'+shotArt(i,0)+'<figcaption>폰은 이렇게</figcaption></figure><figure>'+shotArt(i,1)+'<figcaption>화면에는 이렇게</figcaption></figure></div>'}
 /* 구도 이름: 일곱 가지면 누르는 단추(큰 그림), 아니면 글만 */
 function shotLnk(n){var t=String(n||'');return shotI(t)<0?esc(t):'<button type="button" class="shlnk" data-shotpic="'+esc(t)+'" title="구도 그림 보기">'+esc(t)+'</button>'}
 function shotOpen(n,from){var i=shotI(n);if(i<0)return;shotClose();var s=SHOTS[i];
-  document.body.insertAdjacentHTML('beforeend','<div id="shotBox" role="dialog" aria-modal="true" aria-labelledby="shotBoxT"><div class="shpw"><h2 id="shotBoxT">'+esc(s[0])+'</h2>'+shotPic(s[0])+'<div class="shhow">'+esc(s[2])+'</div><button type="button" class="btn" data-shotx>닫기</button></div></div>');
+  document.body.insertAdjacentHTML('beforeend','<div id="shotBox" role="dialog" aria-modal="true" aria-labelledby="shotBoxT"><div class="shpw'+(S.shmask?' mkon':'')+'"><h2 id="shotBoxT">'+esc(s[0])+'</h2>'+shotPic(s[0])+shMkBar()+'<div class="shhow">'+esc(s[2])+'</div><button type="button" class="btn" data-shotx>닫기</button></div></div>');
   var bx=document.getElementById('shotBox');bx._from=from||null;bx.querySelector('[data-shotx]').focus()}
 function shotClose(){var bx=document.getElementById('shotBox');if(!bx)return false;var f=bx._from;bx.remove();if(f&&f.focus&&document.body.contains(f))try{f.focus({preventScroll:true})}catch(e){}return true}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-shotpic],[data-shotx],#shotBox');if(!b)return;
   if(b.id==='shotBox'){if(e.target===b)shotClose();return}
   e.preventDefault();e.stopPropagation();if(b.hasAttribute('data-shotx'))return shotClose();shotOpen(b.getAttribute('data-shotpic'),b)},true);
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-shmask],[data-shsit],[data-shsitt],[data-shview]');if(!b)return;
+  if(b.hasAttribute('data-shsitt')){S.shsitOpen=!S.shsitOpen;var w=b.closest('.shsit');if(w)w.classList.toggle('open',S.shsitOpen);b.setAttribute('aria-expanded',S.shsitOpen);b.innerHTML=shSitT();return}
+  if(b.hasAttribute('data-shmask')){S.shmask=!S.shmask;[].forEach.call(document.querySelectorAll('.shmw,.shpw'),function(x){x.classList.toggle('mkon',S.shmask)});[].forEach.call(document.querySelectorAll('[data-shmask]'),function(x){x.setAttribute('aria-pressed',S.shmask);x.textContent=S.shmask?'가려지는 자리 숨기기':'가려지는 자리 보기'});return}
+  if(b.hasAttribute('data-shsit')){var i=+b.getAttribute('data-shsit');S.shsit=S.shsit===i?null:i;var hit=S.shsit==null?[]:SHSIT[i][1],g=document.querySelector('.shg');
+    [].forEach.call(document.querySelectorAll('[data-shsit]'),function(x){x.setAttribute('aria-pressed',+x.getAttribute('data-shsit')===S.shsit)});[].forEach.call(document.querySelectorAll('[data-shsitt]'),function(x){x.innerHTML=shSitT()});if(!g)return;g.classList.toggle('shsel',hit.length>0);
+    var f=null;[].forEach.call(g.querySelectorAll('.shc'),function(c){var on=hit.indexOf(+c.getAttribute('data-shi'))>=0;c.classList.toggle('shhit',on);if(on&&!f)f=c});if(f)f.scrollIntoView({block:'nearest',behavior:'smooth'});return}
+  if(b.hasAttribute('data-shview')){S.shg=b.getAttribute('data-shview')==='1';var it=itemBy(S.open),sh=document.getElementById('shots');if(it&&sh){sh.innerHTML=shotList(it);var nb=sh.querySelector('[data-shview="'+(S.shg?1:0)+'"]');if(nb)nb.focus({preventScroll:true})}}});
+document.addEventListener('toggle',function(e){if(e.target&&e.target.classList&&e.target.classList.contains('shpre'))S.shpre=e.target.open},true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('shotBox')){e.stopPropagation();e.preventDefault();shotClose()}},true);
 /* 틀: ask = 만들기 전에 묻는 것(k 는 a,b,c…), scenes 의 {a} 자리에 답이 들어간다. 답이 없으면 ex(예시)로 채우고 표시한다. need = 확인한 내용만 넣어야 하는 곳. 말과 자막이 배열이면 다시 만들 때마다 다른 표현을 쓴다 */
 var DTPL={
@@ -2341,7 +2358,7 @@ function howPage(){
   var n=Math.max(0,Math.min(HOWS.length-1,+S.hs||0)),b='';
   var h='<div class="bar"><h2 class="h1">찍는 법</h2><span class="hs">처음 찍는 분도 따라 할 수 있게 순서대로 적었습니다.</span></div><div class="hw"><div class="panel hwn">'+HOWS.map(function(x,i){return '<button class="swi'+(i===n?' on':'')+'" data-act="hs" data-v="'+i+'"><b>'+x+'</b></button>'}).join('')+'</div><div class="hwm">';
   if(n===0)b='<div class="panel"><h2>대본부터 올리기까지</h2><div class="hsteps">'+SHOW.map(function(x,i){return '<div><i>'+(i+1)+'</i><div><b>'+x[0]+'</b><span>'+x[1]+'</span></div></div>'}).join('')+'</div><button class="btn pri" style="justify-self:start" data-tab="script">대본 만들러 가기</button></div>';
-  else if(n===1)b='<div class="panel"><h2>구도 7가지</h2><div class="hs">왼쪽은 폰을 두는 자리, 오른쪽은 화면에 찍히는 모습입니다.</div><div class="shg">'+SHOTS.map(function(s){return '<div class="shc">'+shotPic(s[0])+'<b>'+s[0]+'</b><small>'+s[1]+'</small><div>'+s[2]+'</div></div>'}).join('')+'</div></div>';
+  else if(n===1){var sh=S.shsit!=null&&SHSIT[S.shsit]?SHSIT[S.shsit][1]:null;b='<div class="panel shmw'+(S.shmask?' mkon':'')+'"><h2>구도 7가지</h2><div class="hs">왼쪽은 폰을 두는 자리, 오른쪽은 화면에 찍히는 모습입니다.</div>'+shSitHtml()+shMkBar()+'<div class="shg'+(sh?' shsel':'')+'">'+SHOTS.map(function(s,i){return '<div class="shc'+(sh&&sh.indexOf(i)>=0?' shhit':'')+'" data-shi="'+i+'">'+shotPic(s[0])+'<b>'+s[0]+'</b><small>'+s[1]+'</small><div>'+s[2]+'</div></div>'}).join('')+'</div></div>'}
   else if(n>=2&&n<=5)b=howList(MAKE[n-2]);
   else if(n===6){var ex=S.rchs.filter(function(r){return r.ch===S.ch&&/자막/.test(r.tone||'')&&mult(r)>=5}).sort(function(a,b){return mult(b)-mult(a)}).slice(0,3);
     b='<div class="panel"><h2>장면마다 자막 넣는 법</h2>'+PARTG.map(function(x){return '<div class="srow"><span>'+x[0]+'</span><div>'+x[1]+'</div></div>'}).join('')+'</div><div class="panel"><h2>형식마다 이렇게 씁니다</h2>'+Object.keys(SUBG).map(function(k){var g=SUBG[k];return '<div class="fmr"><b>'+k+'</b><div><div class="srow"><span>자막</span><div>'+g.sub+'</div></div><div class="srow"><span>효과음</span><div>'+g.sfx+'</div></div><div class="srow"><span>배경음악</span><div>'+g.bgm+'</div></div></div></div>'}).join('')+'<div class="guide">대본을 만들면 그 코너에 맞는 자막 방식과 배경음악이 같이 들어갑니다.</div></div>'+
@@ -2478,7 +2495,12 @@ function edChecks(it,so){
 function shotList(it){var ss=shotStat(it),l=ss.l,ns=[];(it.scenes||[]).forEach(function(x,i){if(noShot(x)&&!adOnly(x))ns.push(i+1)});
   var ad=((it.scenes||[]).some(adOnly)?'<div class="shad">고지 자막은 편집할 때 넣어요</div>':'')+(ns.length?'<div class="shad">'+ns.join(', ')+'번 장면은 따로 찍지 않아요</div>':''),eg=l.some(function(r){return /^\(예\)/.test(r.t)})?'<div class="shad">화면은 예시예요. 비슷하게 찍으면 돼요.</div>':'';
   if(!l.length)return ad+ '<div style="color:var(--sub)">대본의 "화면" 칸을 적으면 찍을 장면이 여기에 모여요.</div>';
-  return eg+'<div class="shn" id="shotN">'+shotNTxt(ss)+'</div>'+l.map(function(r){var x=r.x,say=shotSay(x);return '<label class="shot"><input type="checkbox" data-shotk="'+esc(r.key)+'"'+(shotOn(it,r)?' checked':'')+(S.ro?' disabled':'')+'><span><small>'+(r.i+1)+'번'+(x.k?' · '+esc(x.k):'')+(x.shot?' · '+shotLnk(x.shot):'')+'</small>'+shotShow(r.t)+(/〔채울 곳/.test(say)?'<em class="shsay shnf">(말을 아직 안 채웠어요)</em>':say?'<em class="shsay">'+esc(say)+'</em>':'')+'</span></label>'+(/〔채울 곳/.test(say+' '+r.t)&&!S.ro?'<button class="btn sm shfill" data-act="shFill" data-id="'+esc(it.id)+'" data-v="'+(r.i+1)+'">말 먼저 채우기</button>':'')}).join('')+ad}
+  var row=function(r,gp){var x=r.x,say=shotSay(x);return '<label class="shot"><input type="checkbox" data-shotk="'+esc(r.key)+'"'+(shotOn(it,r)?' checked':'')+(S.ro?' disabled':'')+'><span><small>'+(r.i+1)+'번'+(x.k?' · '+esc(x.k):'')+(x.shot&&!gp?' · '+shotLnk(x.shot):'')+'</small>'+shotShow(r.t)+(/〔채울 곳/.test(say)?'<em class="shsay shnf">(말을 아직 안 채웠어요)</em>':say?'<em class="shsay">'+esc(say)+'</em>':'')+'</span></label>'+(/〔채울 곳/.test(say+' '+r.t)&&!S.ro?'<button class="btn sm shfill" data-act="shFill" data-id="'+esc(it.id)+'" data-v="'+(r.i+1)+'">말 먼저 채우기</button>':'')};
+  var vw='<div class="shvw" role="group" aria-label="보는 순서">'+[['대본 순서',0],['구도별로 묶기',1]].map(function(v){return '<button type="button" data-shview="'+v[1]+'" aria-pressed="'+(!!S.shg===!!v[1])+'">'+v[0]+'</button>'}).join('')+'</div>';
+  var bd=S.shg?shotGroups(l).map(function(g){return '<div class="shgr"><div class="shgh">'+(g.n?shotSvg(g.n):'')+'<div><b>'+(g.n?shotLnk(g.n):'구도 안 정함')+' · '+g.r.length+'컷</b>'+(g.n&&g.r.length>1?'<span>폰을 한 번 놓고 이어서 찍습니다</span>':'')+'</div></div>'+g.r.map(function(r){return row(r,1)}).join('')+'</div>'}).join(''):l.map(function(r){return row(r)}).join('');
+  return eg+vw+'<div class="shn" id="shotN">'+shotNTxt(ss)+'</div>'+bd+ad}
+/* 구도별로 묶기: 일곱 구도 순서 → 직접 적은 이름(처음 나온 순서) → 구도 안 정함. 장면은 빠지지 않는다 */
+function shotGroups(l){var m={},o=[];l.forEach(function(r){var n=String(r.x.shot||'').trim();if(!m[n]){m[n]={n:n,r:[],k:n?(shotI(n)>=0?shotI(n):100+o.length):1e4};o.push(m[n])}m[n].r.push(r)});return o.sort(function(a,b){return a.k-b.k})}
 /* 화면 조언 글을 촬영 목록에 보이는 모양으로 (저장된 글·체크 열쇠는 그대로) */
 function shotShow(t){t=String(t||'').replace(/〔채울 곳[^〕]*〕/g,'(아직 안 채웠어요)');var m=/^\(예\)\s*(.*)$/.exec(t);if(!m)return esc(t);var b=m[1],nt='',i=b.indexOf(' · ');if(i>=0){nt=b.slice(i+3);b=b.slice(0,i)}var an=/ \(다른 각도\)$/.test(b);b=b.replace(/ \(다른 각도\)$/,'');
   return esc(b)+(an?' <span class="shan">앞 장면과 각도를 바꿔서</span>':'')+(nt?'<em class="shnt">'+esc(nt)+'</em>':'')}
@@ -2528,7 +2550,7 @@ function editor(it){
   h+='</div>';
   /* 찍으러 가기: 촬영 목록을 맨 위에 크게, 레퍼런스 · 기획은 아래에 접어 둔다 */
   if(S.shoot===it.id){var ab=h.slice(i1,i2),c3=h.slice(i2,h.length-6);
-    return '<div class="bar shtop"><button class="btn" data-act="shBack" data-id="'+esc(it.id)+'">← 대본으로</button><span class="saved" id="saved"></span></div><h2 class="h1 shh">찍으러 가기 · '+esc(it.title||'제목 없음')+'</h2>'+likeShootLine(it)+'<div class="shoot">'+c3.replace('<div class="lab">③ 찍고 돌아보기</div>','').replace(likeShootLine(it),'')+'</div><details class="panel shmore"><summary>레퍼런스 · 기획 보기</summary><div class="ed3 shab">'+ab+'</div></details>'}
+    return '<div class="bar shtop"><button class="btn" data-act="shBack" data-id="'+esc(it.id)+'">← 대본으로</button><span class="saved" id="saved"></span></div><h2 class="h1 shh">찍으러 가기 · '+esc(it.title||'제목 없음')+'</h2>'+likeShootLine(it)+'<details class="panel shpre"'+(S.shpre?' open':'')+'><summary>찍기 전 점검</summary><ol><li>폰 자리를 테이프로 표시합니다. 다시 찍을 때 같은 자리에 놓습니다.</li><li>10초만 찍어 화면을 먼저 봅니다. 빛, 가려지는 것, 얼굴이 비치지 않는지 봅니다.</li><li>찍은 뒤 소리를 끄고 다시 봅니다. 자막만으로 뜻이 통하는지 봅니다.</li></ol></details><div class="shoot">'+c3.replace('<div class="lab">③ 찍고 돌아보기</div>','').replace(likeShootLine(it),'')+'</div><details class="panel shmore"><summary>레퍼런스 · 기획 보기</summary><div class="ed3 shab">'+ab+'</div></details>'}
   h+='<div class="two" style="margin-top:18px"><div>'+talksHtml('i:'+it.id,'item')+'</div><div class="panel" style="margin-top:0"><h2>의견</h2><div id="cms" style="display:grid;gap:8px">'+cmList(it.id)+'</div>'+
     (S.ro?'':'<textarea id="cmIn" placeholder="의견 남기기" style="min-height:80px"></textarea><button class="btn pri" data-act="cmAdd">의견 올리기</button>')+'</div></div>';
   return h;
@@ -3798,6 +3820,8 @@ function chkNew(first){if(!VER||!window.fetch||document.getElementById('newv'))r
 chkNew(true);setInterval(chkNew,600000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chkNew()});
 /* 판 표시를 누르면 최근 판에서 바뀐 것과 쓰는 순서. 판을 올릴 때 이 목록 맨 위에 한 덩어리를 더한다 (v:'이번 판'은 올릴 때 판 글자로 바꾼다) */
 var VERLOG=[
+ {v:'12/07 02:14',add:['찍는 법에 "이럴 때 이 구도"가 생겼습니다. 상황을 누르면 맞는 구도에 테두리가 생깁니다.','구도 그림에서 "가려지는 자리 보기"를 누르면 인스타 글과 단추에 가려지는 자리가 보입니다(대략).','찍으러 가기와 촬영 목록에서 "구도별로 묶기"를 누르면 같은 구도 장면을 이어서 찍을 수 있습니다.','찍으러 가기 맨 위에 "찍기 전 점검" 세 줄이 생겼습니다.'],
+  use:['찍는 법에서 상황을 눌러 구도를 고릅니다.','찍으러 가기에서 "찍기 전 점검"을 펼쳐 봅니다.','"구도별로 묶기"를 누르고 폰을 한 번 놓은 채 같은 구도를 이어 찍으며 체크합니다.']},
  {v:'12/07 01:05',add:['찍는 법의 구도 7가지 그림을 새로 그렸습니다. 왼쪽은 폰을 두는 자리, 오른쪽은 화면에 찍히는 모습입니다.','대본 장면, 찍으러 가기, 촬영 목록에서 구도 이름을 누르면 큰 그림이 뜹니다.','레퍼런스 영상 10개에 유형, 촬영, 흐름, 장면을 채우고, 이름을 어떤 영상인지 알 수 있게 바꿨습니다.','새 채널 두 곳이 얼굴 없는 채널 묶음으로 올라갑니다.'],
   use:['찍는 법에서 구도 그림을 먼저 봅니다.','대본을 보다가 구도 이름을 누르면 큰 그림이 뜨고, 닫으면 보던 자리로 돌아옵니다.','레퍼런스 영상 카드에서 촬영과 흐름을 보고 [이 방식으로 만들기]를 누릅니다.']},
  {v:'12/06 22:28',add:['레퍼런스 영상 카드에 "이 방식으로 만들기"가 생겼습니다. 누르면 코너를 고르고, 그 영상을 따라 하는 새 편이 대본 탭에 열립니다.','대본 옆에 "따라 하는 영상" 상자가 나옵니다. 누가 나오나, 첫 3초, 가져올 점, 촬영을 보면서 씁니다.','찍으러 가기와 촬영 목록 맨 위에 그 영상의 찍는 법 한 줄이 나옵니다.','추천은 얼굴 없는 채널이 언제나 먼저입니다. 얼굴 나오는 채널은 그 뒤에 "얼굴 나옴 · 참고"로 나옵니다.','"아직 안 적은 곳" 카드에서 누가 나오는지 바로 고를 수 있습니다.','채널 목록을 "배수 큰 순"과 "평균 조회 큰 순"으로 바꿔 봅니다. 근거가 약한 곳은 "근거 확인" 줄이 따로 나옵니다.','쿠팡 편 대본에는 고지 장면이 꼭 한 번 들어갑니다. 빠진 옛 대본에는 "넣기" 단추가 나옵니다.','작은 글씨를 모두 키웠습니다. 휴대폰에서 알림이 "묻기" 단추를 가리지 않습니다.'],
