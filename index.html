@@ -6,9 +6,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F5F2;--paper:#fff;--ink:#22262B;--sub:#666D78;--line:#E1E3E7;--line2:#C9CDD4;--acc:#2456D6;--accbg:#EEF3FF;--ok:#0B7A4B;--okbg:#E6F5EC;--warn:#9A5B00;--warnbg:#FFF6DF;--bad:#B42318;--soft:#F1F2F4}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C}}
-:root[data-theme="dark"]{--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C}
+:root{--bg:#F5F5F2;--paper:#fff;--ink:#22262B;--sub:#666D78;--line:#E1E3E7;--line2:#C9CDD4;--acc:#2456D6;--accbg:#EEF3FF;--ok:#0B7A4B;--okbg:#E6F5EC;--warn:#9A5B00;--warnbg:#FFF6DF;--bad:#B42318;--soft:#F1F2F4;--fl:#C9CDD4;--sk:#F4C9A4;--skd:#9B5E34;--sv:#7B8FB8;--wd:#E2C29C;--ph:#3A4150}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA}}
+:root[data-theme="dark"]{--bg:#101216;--paper:#1A1D24;--ink:#F1F2F5;--sub:#AEB4BF;--line:#373C47;--acc:#8FB0FF;--accbg:#1E2A4A;--ok:#5DD39E;--okbg:#143326;--warn:#F5B453;--warnbg:#3A2B10;--bad:#FF8A7A;--soft:#232730;--line2:#4A505C;--fl:#9AA3B2;--sk:#E9B892;--skd:#2A1A10;--sv:#5A6C96;--wd:#94704C;--ph:#C9CFDA}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;font-size:18px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -443,6 +443,19 @@ body.askon #askFab{display:none}
 #verPop{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.35);display:grid;place-items:center;padding:16px}#verPop[hidden]{display:none}
 .vpb{background:var(--paper);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:20px 22px;display:grid;gap:14px}
 .vpb h2{margin:0;font-size:22px}.vpv{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}.vpv b{font-size:19px}.vpv small{color:var(--sub);font-size:15px;font-weight:600}.vpv ul,.vpv ol{margin:0;padding-left:22px;font-size:17px;line-height:1.6}
+/* 구도 그림 (두 칸: 폰 자리 · 화면) */
+.shpic{display:flex;gap:12px;align-items:flex-end;justify-content:center;--shh:190px}.shpic figure{margin:0;display:grid;gap:6px;justify-items:center}.shpic figcaption{font-size:15px;font-weight:600;color:var(--sub);text-align:center;white-space:nowrap}
+.shc .shpic svg.shpv,.shpw .shpic svg.shpv{width:var(--shh);height:var(--shh);max-width:none;display:block}.shc .shpic svg.shps,.shpw .shpic svg.shps{width:calc(var(--shh)*.5625);height:var(--shh);max-width:none;display:block}
+.shc{align-content:start}.shc .shpic{background:var(--paper);border-radius:12px;padding:10px 8px;margin-bottom:4px}
+.shg{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.shc{container-type:inline-size}.shc .shpic{--shh:min(190px,calc((100cqw - 30px)/1.5625),calc(100cqw - 142px))}
+.scsh .shbtn{display:grid;gap:4px;justify-items:center;background:none;border:2px solid transparent;border-radius:12px;padding:4px 6px;font:inherit;color:inherit;cursor:pointer}.scsh .shbtn:hover,.scsh .shbtn:focus-visible{border-color:var(--acc);background:var(--accbg)}
+.scsh .shbtn svg.shps{width:60px;height:107px;opacity:1}.scsh .shbtn small{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.scsh .shbtn{display:inline-block;padding:6px 8px;min-height:40px;text-align:left}.scsh .shbtn svg{display:none}}
+button.shlnk{background:none;border:0;padding:2px 2px;margin:0;font:inherit;color:var(--acc);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
+#shotBox{position:fixed;inset:0;z-index:210;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px}
+.shpw{background:var(--paper);color:var(--ink);border-radius:16px;width:100%;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;padding:20px 22px;display:grid;gap:14px;box-sizing:border-box}
+.shpw h2{margin:0;font-size:24px}.shpw{container-type:inline-size}.shpw .shpic{--shh:min(280px,calc((100cqw - 38px)/1.5625),calc(100cqw - 148px));background:var(--soft);border-radius:12px;padding:12px}.shpw .shhow{font-size:18px;line-height:1.55}.shpw [data-shotx]{justify-self:end;min-width:120px}
+@media(max-width:480px){#shotBox{padding:10px}.shpw{padding:16px 14px;max-height:calc(100vh - 20px)}}
 </style>
 
 <header>
@@ -466,7 +479,7 @@ body.askon #askFab{display:none}
 </header>
 <div id="login" hidden><form id="lgForm" class="lgbox"><h1 id="lgTitle">인스타그램 기획</h1><p id="lgSet" hidden>처음 시작합니다. 쓰실 이름과 비밀번호를 지금 정해 주세요. 이 사람이 관리자가 됩니다.</p><label id="lgNameL">이름<input id="lgName" autocomplete="username" required></label><label><span id="lgPwL">비밀번호</span><input id="lgPw" type="password" autocomplete="current-password" required></label><label id="lgPw2L" hidden>비밀번호 한 번 더<input id="lgPw2" type="password" autocomplete="new-password"></label><label class="lgkeep"><input type="checkbox" id="lgKeep"><span>이 기기에서 로그인 유지 (30일)</span></label><p class="lghint">체크하지 않으면 창을 닫을 때 로그아웃됩니다. 여럿이 쓰는 컴퓨터에서는 체크하지 마세요.</p><p id="lgErr" role="alert"></p><button class="btn pri" id="lgBtn">들어가기</button><button type="button" class="btn" id="lgMode">관리자로 들어가기</button></form></div>
 <div class="wrap"><div id="msg"></div><div id="toast"><span id="toastT"></span><button data-act="undo">되돌리기</button></div><div id="app"><div class="empty" style="margin-top:24px">불러오는 중입니다</div></div></div>
-<footer class="ver" id="ver" data-v="1206-2228">판 12/06 22:28</footer>
+<footer class="ver" id="ver" data-v="1207-0105">판 12/07 01:05</footer>
 <button id="askFab" data-act="askOpen" aria-label="물어보기">묻기</button><div id="ask" hidden role="dialog" aria-label="물어보기"></div>
 
 <script>/*F3X-START*/
@@ -1178,7 +1191,7 @@ function scnView(x,i,why,mk){var ns=noShot(x),wn=scrWarn(x.screen),fe=FXON&&S.fx
   if(why&&x.why)h+='<div class="srow why noprint"><span>이유</span><div>'+esc(x.why)+'</div></div>';
   if(!fe&&!(x.line||x.sub||x.screen||x.sfx))h+='<div class="hs">아직 비어 있습니다.</div>';
   var ev=evAt(i);if(ev)h=h.replace('<div class="scb">','<div class="evw"><div class="scb">')+'</div><div class="evc">'+ev+'</div>';
-  return h+'</div>'+(x.shot&&!ns?'<div class="scsh">'+shotSvg(x.shot)+'<small>'+esc(x.shot)+'</small></div>':'')+'</div>';
+  return h+'</div>'+(x.shot&&!ns?'<div class="scsh">'+(shotI(x.shot)<0?'<small>'+esc(x.shot)+'</small>':'<button type="button" class="shbtn" data-shotpic="'+esc(x.shot)+'" title="구도 그림 크게 보기">'+shotSvg(x.shot)+'<small>'+esc(x.shot)+'</small></button>')+'</div>':'')+'</div>';
 }
 function scnEdit(x,i){
   var shots=SHOTS.map(function(q){return q[0]});if(x.shot&&shots.indexOf(x.shot)<0)shots.push(x.shot);
@@ -1708,15 +1721,110 @@ function scripts(){
 
 /* ---------- 구도, 대본 틀 ---------- */
 var SHOTS=[
-  ['위에서 내려찍기','음식, 물건 늘어놓기, 손으로 하는 일','폰을 바닥과 나란히 들고 바로 위에서. 그림자가 지면 창 쪽으로 옮깁니다.','<rect x="52" y="8" width="56" height="12" rx="3" fill="currentColor"/><path d="M80 22v30" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5"/><path d="M72 46l8 8 8-8" fill="none" stroke="currentColor" stroke-width="3"/><rect x="20" y="72" width="120" height="8" rx="3" fill="currentColor" opacity=".35"/><circle cx="80" cy="64" r="9" fill="currentColor" opacity=".7"/>'],
-  ['물건 눈높이','컵, 병, 제품 하나를 보여 줄 때','폰을 물건 높이까지 내리고 정면에서. 뒤 배경은 벽이나 창처럼 단순하게.','<rect x="14" y="30" width="12" height="40" rx="3" fill="currentColor"/><path d="M30 50h44" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5"/><path d="M68 42l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3"/><rect x="92" y="34" width="26" height="38" rx="5" fill="currentColor" opacity=".7"/><rect x="60" y="72" width="90" height="8" rx="3" fill="currentColor" opacity=".35"/>'],
-  ['손 가까이','따르기, 열기, 결과를 보여 줄 때 (첫 3초에 좋음)','손과 물건이 화면의 절반을 넘게 가까이. 초점이 맞을 때까지 1초 기다렸다 움직입니다.','<rect x="22" y="14" width="116" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="80" cy="47" r="22" fill="currentColor" opacity=".7"/><path d="M30 78c14-18 26-22 40-18" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/>'],
-  ['내 눈 시점','걷기, 요리, 책상 앞. 얼굴 없이 "내가 하는 중"을 보여 줄 때','폰을 가슴 높이에 대고 내 손과 앞쪽이 같이 보이게. 걸을 때는 두 손으로 잡습니다.','<circle cx="34" cy="30" r="12" fill="currentColor" opacity=".5"/><rect x="24" y="44" width="20" height="34" rx="6" fill="currentColor" opacity=".5"/><rect x="50" y="46" width="8" height="16" rx="2" fill="currentColor"/><path d="M62 54l60-18M62 54l60 18" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5"/><rect x="124" y="30" width="18" height="48" rx="3" fill="currentColor" opacity=".35"/>'],
-  ['넓게 한 컷','장소가 바뀔 때, 마무리 장면 (하늘, 창밖, 길)','움직이지 말고 3초 넘게 가만히. 수평만 맞추면 됩니다.','<rect x="14" y="14" width="132" height="66" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 62l34-24 26 18 22-14 50 24" fill="none" stroke="currentColor" stroke-width="3" opacity=".7"/><circle cx="118" cy="30" r="7" fill="currentColor" opacity=".7"/>'],
-  ['화면·자료 찍기','검사 결과, 달력, 앱 화면, 영수증','반사가 없게 살짝 비스듬히. 이름, 병원 이름, 번호는 손가락이나 스티커로 가립니다.','<rect x="40" y="10" width="80" height="72" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M52 28h56M52 42h56M52 56h30" stroke="currentColor" stroke-width="4" opacity=".6"/><rect x="88" y="52" width="24" height="10" rx="3" fill="currentColor"/>'],
-  ['세워 두고 찍기','동작 전체, 개그 장면, 두 손을 다 쓸 때','컵이나 책에 기대 세우고 녹화를 누른 뒤 들어갑니다. 얼굴이 안 나오게 어깨 아래로 맞춥니다.','<rect x="20" y="26" width="12" height="40" rx="3" fill="currentColor"/><path d="M26 66v14M14 80h24" stroke="currentColor" stroke-width="3"/><path d="M36 46h40" stroke="currentColor" stroke-width="3" stroke-dasharray="5 5"/><rect x="96" y="30" width="24" height="50" rx="8" fill="currentColor" opacity=".6"/><path d="M96 44l-16 14M120 44l16 14" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".6"/>']
+  ['위에서 내려찍기','음식, 물건 늘어놓기, 손으로 하는 일','폰을 바닥과 나란히 들고 바로 위에서. 그림자가 지면 창 쪽으로 옮깁니다.'],
+  ['물건 눈높이','컵, 병, 제품 하나를 보여 줄 때','폰을 물건 높이까지 내리고 정면에서. 뒤 배경은 벽이나 창처럼 단순하게.'],
+  ['손 가까이','따르기, 열기, 결과를 보여 줄 때 (첫 3초에 좋음)','손과 물건이 화면의 절반을 넘게 가까이. 초점이 맞을 때까지 1초 기다렸다 움직입니다.'],
+  ['내 눈 시점','걷기, 요리, 책상 앞. 얼굴 없이 "내가 하는 중"을 보여 줄 때','폰을 가슴 높이에 대고 내 손과 앞쪽이 같이 보이게. 걸을 때는 두 손으로 잡습니다.'],
+  ['넓게 한 컷','장소가 바뀔 때, 마무리 장면 (하늘, 창밖, 길)','움직이지 말고 3초 넘게 가만히. 수평만 맞추면 됩니다.'],
+  ['화면·자료 찍기','검사 결과, 달력, 앱 화면, 영수증','반사가 없게 살짝 비스듬히. 이름, 병원 이름, 번호는 손가락이나 스티커로 가립니다.'],
+  ['세워 두고 찍기','동작 전체, 개그 장면, 두 손을 다 쓸 때','컵이나 책에 기대 세우고 녹화를 누른 뒤 들어갑니다. 얼굴이 안 나오게 어깨 아래로 맞춥니다.']
 ];
-function shotSvg(n){var s=SHOTS.filter(function(x){return x[0]===n})[0];return s?'<svg viewBox="0 0 160 90" aria-hidden="true">'+s[3]+'</svg>':''}
+/* 구도 그림: 왼쪽 = 옆에서 본 폰 자리(0 0 160 160), 오른쪽 = 세로 화면(0 0 90 160). 글자 없음. 색은 화면 색 변수 */
+var SHA={
+ c:function(f,s,w){return ' style="'+(f?'fill:var(--'+f+');':'fill:none;')+(s?'stroke:var(--'+s+');stroke-width:'+(w||2.5)+';stroke-linejoin:round;stroke-linecap:round':'')+'"'},
+ p:function(d,f,s,w){return '<path d="'+d+'"'+SHA.c(f,s,w)+'/>'},
+ r:function(x,y,w,h,rx,f,s,sw){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'"'+SHA.c(f,s,sw)+'/>'},
+ o:function(x,y,r,f,s,w){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'"'+SHA.c(f,s,w)+'/>'},
+ e:function(x,y,rx,ry,f,s,w){return '<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'"'+SHA.c(f,s,w)+'/>'},
+ g:function(t,b){return '<g transform="'+t+'">'+b+'</g>'},
+ /* 굵은 선 두 겹(바깥 테두리 + 안 색) */
+ ln:function(L,f,s,sep){var o=function(q){return '<path d="'+q[0]+'" style="fill:none;stroke:var(--'+s+');stroke-width:'+(q[1]+3)+';stroke-linecap:round;stroke-linejoin:round"/>'},i=function(q){return '<path d="'+q[0]+'" style="fill:none;stroke:var(--'+f+');stroke-width:'+q[1]+';stroke-linecap:round;stroke-linejoin:round"/>'};
+  return sep?L.map(function(q){return o(q)+i(q)}).join(''):L.map(o).join('')+L.map(i).join('')},
+ /* 손: (0,0)이 손바닥 가운데, 손가락은 +x 쪽. arm = 소매 길이 */
+ hand:function(x,y,a,s,arm,open,fl){var L=[];if(arm)L.push(['M'+(-arm)+' 0L-6 0',12]);
+  var F=open?[['M4 5.2L15 7.6',3.2],['M5 1.7L19 2.6',3.3],['M5 -1.8L20 -2.2',3.3],['M4 -5.2L18.5 -6.8',3.3]]:[['M4 5.2L11 6.6L12.5 9.6',3.2],['M5 1.7L13.5 2.4L15 5.8',3.3],['M5 -1.8L14 -2.2L16 1.4',3.3],['M4 -5.2L13 -6L15 -2.6',3.3]];
+  var h=SHA.ln(F,'sk','skd',1)+SHA.p('M-6 -7Q4 -9.5 7 -6Q8.5 0 7 6.5Q0 9 -6 7Z','sk','skd',2.6)+SHA.ln([['M0 -6L8.5 -11.5',4]],'sk','skd');
+  return '<g transform="translate('+x+' '+y+') rotate('+a+') scale('+s+' '+(fl?-s:s)+')">'+(arm?SHA.ln([L[0]],'sv','ink'):'')+h+'</g>'},
+ /* 폰(뒷면): 둥근 모서리 + 카메라 점. (x,y) 가운데, 세로 w×h, 돌림 a */
+ phone:function(x,y,w,h,a){return '<g transform="translate('+x+' '+y+') rotate('+a+')">'+SHA.r(-w/2,-h/2,w,h,w*.2,'ink','ink',1)+SHA.r(-w/2+2,-h/2+2,w-4,h-4,w*.15,'ph')+SHA.o(-w/2+w*.3,-h/2+w*.3,w*.15,'paper','acc',1.6)+'</g>'},
+ /* 찍히는 쪽: 연한 부채꼴 */
+ cone:function(x,y,x1,y1,x2,y2){return '<path d="M'+x+' '+y+'L'+x1+' '+y1+'L'+x2+' '+y2+'Z" style="fill:var(--acc);opacity:.16"/>'},
+ arr:function(x,y,x2,y2){var a=Math.atan2(y2-y,x2-x),c=Math.cos(a),s=Math.sin(a),bx=x2-c*9,by=y2-s*9;
+  return '<path d="M'+x+' '+y+'L'+bx.toFixed(1)+' '+by.toFixed(1)+'" style="stroke:var(--acc);stroke-width:4.5;stroke-linecap:round;fill:none"/><path d="M'+x2+' '+y2+'L'+(bx-s*7).toFixed(1)+' '+(by+c*7).toFixed(1)+'L'+(bx+s*7).toFixed(1)+' '+(by-c*7).toFixed(1)+'Z" style="fill:var(--acc)"/>'},
+ table:function(x,w,y){return SHA.r(x,y,w,8,3,'wd','ink',2)+SHA.r(x+8,y+8,6,160-y,1,'wd','ink',2)+SHA.r(x+w-14,y+8,6,160-y,1,'wd','ink',2)},
+ floor:function(){return SHA.p('M0 156H160','','fl',3)},
+ /* 옆에서 본 책 한 권: 표지 색 f, 오른쪽 끝에 종이 */
+ book:function(x,y,w,h,f){return SHA.r(x,y,w,h,2,f,'ink',2)+SHA.r(x+w-7,y+2.5,5,h-5,1,'paper')},
+ /* 어깨 아래 몸통(옆모습), (x,y) = 어깨 */
+ /* 어깨 아래 몸통(옆모습): 그림 위 끝에서 잘려 들어온다. x = 몸 가운데, y = 허리 */
+ body:function(x,y){return SHA.p('M'+(x-6)+' '+y+'V156M'+(x+7)+' '+y+'V156','','ink',10)+SHA.p('M'+(x-15)+' -4V'+(y+4)+'Q'+x+' '+(y+10)+' '+(x+15)+' '+(y+4)+'V-4Z','sv','ink',2.5)},
+ /* 세로 화면 틀 안 그림: 바탕 b + 그림 */
+ scr:function(bg,in1){return '<defs><clipPath id="CLIPID"><rect x="5" y="5" width="80" height="150" rx="9"/></clipPath></defs><g clip-path="url(#CLIPID)">'+SHA.r(0,0,90,160,0,bg)+in1+'</g>'+SHA.r(5,5,80,150,9,'','ink',3.5)},
+ /* 위에서 본 그릇 */
+ bowlTop:function(x,y,r){return SHA.o(x,y,r,'paper','ink',2.5)+SHA.o(x,y,r*.72,'ok','ink',1.5)+SHA.o(x-r*.25,y-r*.15,r*.16,'warn')+SHA.o(x+r*.22,y+r*.2,r*.14,'warn')+SHA.o(x+r*.2,y-r*.3,r*.11,'paper')},
+ cup:function(x,y,w,h){return SHA.p('M'+(x-w/2)+' '+y+'h'+w+'l'+(-w*.1)+' '+h+'h'+(-w*.8)+'z','acc','ink',2.5)+SHA.p('M'+(x+w*.45)+' '+(y+h*.22)+'q'+(w*.38)+' 0 '+(w*.3)+' '+(h*.32)+'q-'+(w*.05)+' '+(h*.2)+' -'+(w*.36)+' '+(h*.22),'','ink',2.6)},
+ bottle:function(x,y,a,s){return '<g transform="translate('+x+' '+y+') rotate('+a+') scale('+s+')">'+SHA.p('M-9 28V-4Q-9 -10 -3 -14V-23H3V-14Q9 -10 9 -4V28Z','ok','ink',2.5)+SHA.r(-4.5,-28,9,6,1.5,'ink')+SHA.r(-9,4,18,12,0,'paper','ink',1.5)+'</g>'},
+ /* 팔 윗부분(어깨 → 팔꿈치) */
+ arm:function(x,y,x2,y2){return SHA.ln([['M'+x+' '+y+'L'+x2+' '+y2,12]],'sv','ink')}
+};
+var SHOTART=[
+ /* 1 위에서 내려찍기: 그릇 바로 위, 폰은 바닥과 나란히 */
+ [function(){return SHA.floor()+SHA.table(8,144,114)+SHA.cone(80,46,52,112,108,112)+SHA.p('M56 114q24 -18 48 0z','paper','ink',2.5)+SHA.e(80,105,19,5,'ok','ink',1.5)
+   +SHA.hand(42,40,0,1.3,40)+SHA.phone(80,40,11,44,90)+SHA.arr(80,54,80,86)},
+  function(){return SHA.scr('wd',SHA.bowlTop(45,80,25)+SHA.hand(-2,92,-14,1.35,30,1)+SHA.hand(92,92,194,1.35,30,1,1))}],
+/* 2 물건 눈높이: 컵과 같은 높이, 옆으로. 팔은 왼쪽 끝에서 */
+ [function(){return SHA.floor()+SHA.table(4,152,110)+SHA.cone(50,80,118,60,118,110)+SHA.cup(124,72,26,38)
+   +SHA.phone(42,80,20,38,0)+SHA.hand(24,92,-8,1.2,30)+SHA.arr(58,80,96,80)},
+  function(){return SHA.scr('accbg',SHA.r(0,112,90,48,0,'wd')+SHA.p('M0 112H90','','ink',2.5)+SHA.cup(42,62,40,52))}],
+ /* 3 손 가까이: 폰이 손과 물건에 바짝. 팔은 왼쪽 끝에서 */
+ [function(){return SHA.floor()+SHA.table(4,152,118)+SHA.cup(100,92,22,26)+SHA.bottle(122,62,-143,.8)+SHA.p('M106 84q-3 6 -4 14','','acc',3)+SHA.hand(138,50,200,1,30)
+   +SHA.cone(80,78,96,56,114,122)+SHA.phone(76,82,16,30,0)+SHA.hand(66,86,0,1,70)},
+  function(){return SHA.scr('accbg',SHA.r(0,140,90,20,0,'wd')+SHA.p('M0 140H90','','ink',2.5)+SHA.cup(56,116,40,26)+SHA.p('M64 104q1 6 0 14','','acc',5)+SHA.bottle(40,62,150,1.75)+SHA.hand(12,50,-30,1.9,24))}],
+ /* 4 내 눈 시점: 폰을 가슴에 대고 아래 앞쪽, 다른 손은 조리대 위 물건을 만진다 */
+ [function(){return SHA.floor()+SHA.r(84,98,76,62,2,'wd','ink',2.5)+SHA.r(100,92,48,6,2,'paper','ink',2)+SHA.o(116,87,5,'ok','ink',1.5)+SHA.o(130,88,4,'warn','ink',1.5)
+   +SHA.body(24,100)+SHA.arm(26,26,50,70)+SHA.hand(106,88,12,1.1,50)
+   +SHA.arm(22,24,30,64)+SHA.hand(40,58,-70,1,8)+SHA.phone(48,54,11,26,-25)+SHA.cone(54,62,98,90,150,90)},
+  function(){return SHA.scr('wd',SHA.r(10,24,70,70,6,'paper','ink',2.5)+SHA.o(28,40,8,'ok','ink',1.8)+SHA.o(34,70,9,'ok','ink',1.8)+SHA.o(58,54,8,'warn','ink',1.8)
+   +SHA.hand(24,100,-76,1.35,70)+SHA.hand(66,88,-102,1.35,90,1,1))}],
+ /* 5 넓게 한 컷: 서서 폰을 앞으로, 멀리 건물·나무·길 */
+ [function(){return SHA.r(0,0,160,124,0,'accbg')+SHA.r(0,124,160,36,0,'okbg')+SHA.p('M0 124H160','','ink',1.5)+SHA.o(140,24,7,'warn')
+   +SHA.p('M110 124L122 124L150 160L86 160Z','soft','ink',1.5)+SHA.p('M116 128v6M117 142v8','','warn',2)
+   +SHA.r(92,108,8,16,1,'line2','ink',1.5)+SHA.r(102,100,9,24,1,'line2','ink',1.5)+SHA.r(128,104,10,20,1,'line2','ink',1.5)+SHA.r(140,111,7,13,1,'line2','ink',1.5)
+   +SHA.p('M151 124v-6','','ink',2)+SHA.o(151,114,5,'ok','ink',1.5)+SHA.p('M84 124v-5','','ink',2)+SHA.o(84,115,4.5,'ok','ink',1.5)
+   +SHA.cone(70,56,160,6,160,122)+SHA.floor()+SHA.body(24,104)+SHA.arm(26,24,40,60)+SHA.hand(56,57,-12,1.1,16)+SHA.phone(66,56,11,26,0)+SHA.arr(76,56,100,56)},
+  function(){return SHA.scr('accbg',SHA.o(64,32,8,'warn')+SHA.p('M12 40q6 -6 12 0q6 -6 12 0','','paper',3)
+   +SHA.r(0,106,90,54,0,'okbg')+SHA.p('M40 106L50 106L86 160L4 160Z','soft','ink',2)+SHA.p('M45 112v8M45 128v10M45 146v12','','warn',3)+SHA.p('M0 106H90','','ink',2)
+   +SHA.r(8,92,9,14,1,'line2','ink',1.5)+SHA.r(19,86,10,20,1,'line2','ink',1.5)+SHA.r(58,90,10,16,1,'line2','ink',1.5)+SHA.r(70,95,8,11,1,'line2','ink',1.5)
+   +SHA.p('M36 106v-6M83 106v-5','','ink',2)+SHA.o(36,96,5,'ok','ink',1.5)+SHA.o(83,97,4.5,'ok','ink',1.5))}],
+ /* 6 화면·자료 찍기: 책상 위 종이와 켜진 폰을 비스듬히 */
+ [function(){return SHA.floor()+SHA.table(4,152,118)+SHA.p('M8 118L152 118L140 104L20 104Z','wd','ink',2)+SHA.p('M72 115L128 115L122 106L78 106Z','paper','ink',2)+SHA.p('M34 115L58 115L56 107L38 107Z','acc','ink',2)+SHA.cone(58,54,34,115,128,113)
+   +SHA.hand(34,40,10,1.1,30)+SHA.phone(52,50,11,40,55)+SHA.arr(62,66,80,96)},
+  function(){return SHA.scr('wd',SHA.p('M8 26l46 -3l5 116l-49 3z','paper','ink',2.5)+SHA.p('M16 46l32 -2M17 62l32 -2M18 78l32 -2M19 94l32 -2M20 110l20 -1','','sub',3.5)+SHA.r(14,28,26,11,4,'acc','ink',1.5)
+   +SHA.r(62,52,22,42,5,'ink','ink',1.5)+SHA.r(65,56,16,34,2,'acc')+SHA.r(67,59,12,6,1,'paper')+SHA.r(67,68,12,3,1,'paper')+SHA.r(67,74,12,3,1,'paper')+SHA.r(67,80,8,3,1,'paper'))}],
+ /* 7 세워 두고 찍기: 책 두 권에 기댄 폰, 떨어져 선 사람 */
+ [function(){return SHA.floor()+SHA.body(126,92)+SHA.arm(124,22,118,62)+SHA.hand(110,102,101,1,38,1)+SHA.table(4,152,112)+SHA.book(8,99,34,13,'acc')+SHA.book(11,86,30,13,'ok')+SHA.phone(46,95,12,32,-12)+SHA.cone(50,86,104,20,104,140)+SHA.arr(54,90,80,90)},
+  function(){return SHA.scr('accbg',SHA.ln([['M14 26L10 112',16],['M76 26L80 112',16]],'sv','ink',1)
+   +SHA.p('M20 0H70Q78 6 76 26L72 118H18L14 26Q12 6 20 0Z','sv','ink',2.5)+SHA.p('M36 0L45 14L54 0Z','paper','ink',2)+SHA.p('M36 0L45 14L38 20L30 2ZM54 0L45 14L52 20L60 2Z','paper','ink',2)
+   +SHA.p('M45 16V112','','ink',2)+SHA.o(45,34,2.8,'paper','ink',1.5)+SHA.o(45,54,2.8,'paper','ink',1.5)+SHA.o(45,74,2.8,'paper','ink',1.5)+SHA.o(45,94,2.8,'paper','ink',1.5)
+   +SHA.r(0,116,90,44,0,'wd')+SHA.p('M0 116H90','','ink',2.5)+SHA.e(45,128,18,7,'paper','ink',2.5)
+   +SHA.hand(16,124,20,1.3,14,1)+SHA.hand(74,124,160,1.3,14,1,1))}]
+];
+var SHN=0;
+function shotI(n){for(var i=0;i<SHOTS.length;i++)if(SHOTS[i][0]===n)return i;return -1}
+/* k: 0 = 폰 자리(옆에서 본 것), 1 = 화면에 찍히는 모습 */
+function shotArt(i,k){var a=SHOTART[i];if(!a)return '';return k?'<svg class="shps" viewBox="0 0 90 160" aria-hidden="true">'+a[1]().replace(/CLIPID/g,'shclip'+(++SHN))+'</svg>':'<svg class="shpv" viewBox="0 0 160 160" aria-hidden="true">'+a[0]()+'</svg>'}
+function shotSvg(n){var i=shotI(n);return i<0?'':shotArt(i,1)}
+function shotPic(n){var i=shotI(n);return i<0?'':'<div class="shpic"><figure>'+shotArt(i,0)+'<figcaption>폰은 이렇게</figcaption></figure><figure>'+shotArt(i,1)+'<figcaption>화면에는 이렇게</figcaption></figure></div>'}
+/* 구도 이름: 일곱 가지면 누르는 단추(큰 그림), 아니면 글만 */
+function shotLnk(n){var t=String(n||'');return shotI(t)<0?esc(t):'<button type="button" class="shlnk" data-shotpic="'+esc(t)+'" title="구도 그림 보기">'+esc(t)+'</button>'}
+function shotOpen(n,from){var i=shotI(n);if(i<0)return;shotClose();var s=SHOTS[i];
+  document.body.insertAdjacentHTML('beforeend','<div id="shotBox" role="dialog" aria-modal="true" aria-labelledby="shotBoxT"><div class="shpw"><h2 id="shotBoxT">'+esc(s[0])+'</h2>'+shotPic(s[0])+'<div class="shhow">'+esc(s[2])+'</div><button type="button" class="btn" data-shotx>닫기</button></div></div>');
+  var bx=document.getElementById('shotBox');bx._from=from||null;bx.querySelector('[data-shotx]').focus()}
+function shotClose(){var bx=document.getElementById('shotBox');if(!bx)return false;var f=bx._from;bx.remove();if(f&&f.focus&&document.body.contains(f))try{f.focus({preventScroll:true})}catch(e){}return true}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-shotpic],[data-shotx],#shotBox');if(!b)return;
+  if(b.id==='shotBox'){if(e.target===b)shotClose();return}
+  e.preventDefault();e.stopPropagation();if(b.hasAttribute('data-shotx'))return shotClose();shotOpen(b.getAttribute('data-shotpic'),b)},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('shotBox')){e.stopPropagation();e.preventDefault();shotClose()}},true);
 /* 틀: ask = 만들기 전에 묻는 것(k 는 a,b,c…), scenes 의 {a} 자리에 답이 들어간다. 답이 없으면 ex(예시)로 채우고 표시한다. need = 확인한 내용만 넣어야 하는 곳. 말과 자막이 배열이면 다시 만들 때마다 다른 표현을 쓴다 */
 var DTPL={
  '썰':{psych:'같은 처지인 사람이 "내 얘기다" 하고 멈춥니다. 상황을 먼저 말하고, 잘한 모습보다 솔직한 한마디가 있을 때 끝까지 봅니다.',exTitle:'미루던 일을 오늘 처음 해 봤습니다',
@@ -2233,7 +2341,7 @@ function howPage(){
   var n=Math.max(0,Math.min(HOWS.length-1,+S.hs||0)),b='';
   var h='<div class="bar"><h2 class="h1">찍는 법</h2><span class="hs">처음 찍는 분도 따라 할 수 있게 순서대로 적었습니다.</span></div><div class="hw"><div class="panel hwn">'+HOWS.map(function(x,i){return '<button class="swi'+(i===n?' on':'')+'" data-act="hs" data-v="'+i+'"><b>'+x+'</b></button>'}).join('')+'</div><div class="hwm">';
   if(n===0)b='<div class="panel"><h2>대본부터 올리기까지</h2><div class="hsteps">'+SHOW.map(function(x,i){return '<div><i>'+(i+1)+'</i><div><b>'+x[0]+'</b><span>'+x[1]+'</span></div></div>'}).join('')+'</div><button class="btn pri" style="justify-self:start" data-tab="script">대본 만들러 가기</button></div>';
-  else if(n===1)b='<div class="panel"><h2>구도 7가지</h2><div class="hs">대본의 장면마다 어떤 구도로 찍을지 적혀 있습니다. 이름과 그림을 맞춰 보세요.</div><div class="shg">'+SHOTS.map(function(s){return '<div class="shc">'+shotSvg(s[0])+'<b>'+s[0]+'</b><small>'+s[1]+'</small><div>'+s[2]+'</div></div>'}).join('')+'</div></div>';
+  else if(n===1)b='<div class="panel"><h2>구도 7가지</h2><div class="hs">왼쪽은 폰을 두는 자리, 오른쪽은 화면에 찍히는 모습입니다.</div><div class="shg">'+SHOTS.map(function(s){return '<div class="shc">'+shotPic(s[0])+'<b>'+s[0]+'</b><small>'+s[1]+'</small><div>'+s[2]+'</div></div>'}).join('')+'</div></div>';
   else if(n>=2&&n<=5)b=howList(MAKE[n-2]);
   else if(n===6){var ex=S.rchs.filter(function(r){return r.ch===S.ch&&/자막/.test(r.tone||'')&&mult(r)>=5}).sort(function(a,b){return mult(b)-mult(a)}).slice(0,3);
     b='<div class="panel"><h2>장면마다 자막 넣는 법</h2>'+PARTG.map(function(x){return '<div class="srow"><span>'+x[0]+'</span><div>'+x[1]+'</div></div>'}).join('')+'</div><div class="panel"><h2>형식마다 이렇게 씁니다</h2>'+Object.keys(SUBG).map(function(k){var g=SUBG[k];return '<div class="fmr"><b>'+k+'</b><div><div class="srow"><span>자막</span><div>'+g.sub+'</div></div><div class="srow"><span>효과음</span><div>'+g.sfx+'</div></div><div class="srow"><span>배경음악</span><div>'+g.bgm+'</div></div></div></div>'}).join('')+'<div class="guide">대본을 만들면 그 코너에 맞는 자막 방식과 배경음악이 같이 들어갑니다.</div></div>'+
@@ -2370,7 +2478,7 @@ function edChecks(it,so){
 function shotList(it){var ss=shotStat(it),l=ss.l,ns=[];(it.scenes||[]).forEach(function(x,i){if(noShot(x)&&!adOnly(x))ns.push(i+1)});
   var ad=((it.scenes||[]).some(adOnly)?'<div class="shad">고지 자막은 편집할 때 넣어요</div>':'')+(ns.length?'<div class="shad">'+ns.join(', ')+'번 장면은 따로 찍지 않아요</div>':''),eg=l.some(function(r){return /^\(예\)/.test(r.t)})?'<div class="shad">화면은 예시예요. 비슷하게 찍으면 돼요.</div>':'';
   if(!l.length)return ad+ '<div style="color:var(--sub)">대본의 "화면" 칸을 적으면 찍을 장면이 여기에 모여요.</div>';
-  return eg+'<div class="shn" id="shotN">'+shotNTxt(ss)+'</div>'+l.map(function(r){var x=r.x,say=shotSay(x);return '<label class="shot"><input type="checkbox" data-shotk="'+esc(r.key)+'"'+(shotOn(it,r)?' checked':'')+(S.ro?' disabled':'')+'><span><small>'+(r.i+1)+'번'+(x.k?' · '+esc(x.k):'')+(x.shot?' · '+esc(x.shot):'')+'</small>'+shotShow(r.t)+(/〔채울 곳/.test(say)?'<em class="shsay shnf">(말을 아직 안 채웠어요)</em>':say?'<em class="shsay">'+esc(say)+'</em>':'')+'</span></label>'+(/〔채울 곳/.test(say+' '+r.t)&&!S.ro?'<button class="btn sm shfill" data-act="shFill" data-id="'+esc(it.id)+'" data-v="'+(r.i+1)+'">말 먼저 채우기</button>':'')}).join('')+ad}
+  return eg+'<div class="shn" id="shotN">'+shotNTxt(ss)+'</div>'+l.map(function(r){var x=r.x,say=shotSay(x);return '<label class="shot"><input type="checkbox" data-shotk="'+esc(r.key)+'"'+(shotOn(it,r)?' checked':'')+(S.ro?' disabled':'')+'><span><small>'+(r.i+1)+'번'+(x.k?' · '+esc(x.k):'')+(x.shot?' · '+shotLnk(x.shot):'')+'</small>'+shotShow(r.t)+(/〔채울 곳/.test(say)?'<em class="shsay shnf">(말을 아직 안 채웠어요)</em>':say?'<em class="shsay">'+esc(say)+'</em>':'')+'</span></label>'+(/〔채울 곳/.test(say+' '+r.t)&&!S.ro?'<button class="btn sm shfill" data-act="shFill" data-id="'+esc(it.id)+'" data-v="'+(r.i+1)+'">말 먼저 채우기</button>':'')}).join('')+ad}
 /* 화면 조언 글을 촬영 목록에 보이는 모양으로 (저장된 글·체크 열쇠는 그대로) */
 function shotShow(t){t=String(t||'').replace(/〔채울 곳[^〕]*〕/g,'(아직 안 채웠어요)');var m=/^\(예\)\s*(.*)$/.exec(t);if(!m)return esc(t);var b=m[1],nt='',i=b.indexOf(' · ');if(i>=0){nt=b.slice(i+3);b=b.slice(0,i)}var an=/ \(다른 각도\)$/.test(b);b=b.replace(/ \(다른 각도\)$/,'');
   return esc(b)+(an?' <span class="shan">앞 장면과 각도를 바꿔서</span>':'')+(nt?'<em class="shnt">'+esc(nt)+'</em>':'')}
@@ -3355,7 +3463,7 @@ function askWeek(){
   askSay({a:'이번 주에는 이 '+li.length+'가지를 권합니다.',list:li})}
 /* 어떻게 찍어: 고른 대본의 장면별 구도 */
 function askShots(it){var sc=scFilled(it).slice(0,8);
-  var ls=likeRef(it),lsh=ls?refShoot(ls,refChan(ls)):'';askSay({a:'「'+cut1(it.title||'이 편',20)+'」 장면별 구도입니다. 구도 그림은 찍는 법에 있어요.'+(lsh?' 따라 하는 영상 @'+String(ls.account||'').replace(/^@/,'')+': '+lsh:''),list:sc.map(function(x,i){return '<div><span><b>'+(i+1)+'. '+esc(x.k||'장면')+'</b> · '+esc(x.shot||'구도 없음')+(x.screen?' · '+esc(cut1(x.screen,30)):'')+'</span></div>'}),go:'how:1',btns:[{l:'대본 보기',at:gAttr('sid:'+it.id)}]})}
+  var ls=likeRef(it),lsh=ls?refShoot(ls,refChan(ls)):'';askSay({a:'「'+cut1(it.title||'이 편',20)+'」 장면별 구도입니다. 구도 이름을 누르면 그림이 보여요.'+(lsh?' 따라 하는 영상 @'+String(ls.account||'').replace(/^@/,'')+': '+lsh:''),list:sc.map(function(x,i){return '<div><span><b>'+(i+1)+'. '+esc(x.k||'장면')+'</b> · '+(x.shot?shotLnk(x.shot):'구도 없음')+(x.screen?' · '+esc(cut1(x.screen,30)):'')+'</span></div>'}),go:'how:1',btns:[{l:'대본 보기',at:gAttr('sid:'+it.id)}]})}
 /* 대본 명령 다섯 가지 (인스타스럽게 · 첫 문장 3개 · 자막 16자로 · 편집 표 · 쓰면 안 되는 말). 규칙으로만 만든다. 결과는 제안이고, 누르기 전에는 아무것도 저장하지 않는다 */
 var HJ=function(c){return String(c||'').charCodeAt(0)-0xAC00},HC=function(i,v,f){return String.fromCharCode(0xAC00+i*588+v*28+(f||0))};
 /* 낱말 통째로 정한 것 (ㄹ 받침이 빠진 말 등) */
@@ -3690,6 +3798,8 @@ function chkNew(first){if(!VER||!window.fetch||document.getElementById('newv'))r
 chkNew(true);setInterval(chkNew,600000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chkNew()});
 /* 판 표시를 누르면 최근 판에서 바뀐 것과 쓰는 순서. 판을 올릴 때 이 목록 맨 위에 한 덩어리를 더한다 (v:'이번 판'은 올릴 때 판 글자로 바꾼다) */
 var VERLOG=[
+ {v:'12/07 01:05',add:['찍는 법의 구도 7가지 그림을 새로 그렸습니다. 왼쪽은 폰을 두는 자리, 오른쪽은 화면에 찍히는 모습입니다.','대본 장면, 찍으러 가기, 촬영 목록에서 구도 이름을 누르면 큰 그림이 뜹니다.','레퍼런스 영상 10개에 유형, 촬영, 흐름, 장면을 채우고, 이름을 어떤 영상인지 알 수 있게 바꿨습니다.','새 채널 두 곳이 얼굴 없는 채널 묶음으로 올라갑니다.'],
+  use:['찍는 법에서 구도 그림을 먼저 봅니다.','대본을 보다가 구도 이름을 누르면 큰 그림이 뜨고, 닫으면 보던 자리로 돌아옵니다.','레퍼런스 영상 카드에서 촬영과 흐름을 보고 [이 방식으로 만들기]를 누릅니다.']},
  {v:'12/06 22:28',add:['레퍼런스 영상 카드에 "이 방식으로 만들기"가 생겼습니다. 누르면 코너를 고르고, 그 영상을 따라 하는 새 편이 대본 탭에 열립니다.','대본 옆에 "따라 하는 영상" 상자가 나옵니다. 누가 나오나, 첫 3초, 가져올 점, 촬영을 보면서 씁니다.','찍으러 가기와 촬영 목록 맨 위에 그 영상의 찍는 법 한 줄이 나옵니다.','추천은 얼굴 없는 채널이 언제나 먼저입니다. 얼굴 나오는 채널은 그 뒤에 "얼굴 나옴 · 참고"로 나옵니다.','"아직 안 적은 곳" 카드에서 누가 나오는지 바로 고를 수 있습니다.','채널 목록을 "배수 큰 순"과 "평균 조회 큰 순"으로 바꿔 봅니다. 근거가 약한 곳은 "근거 확인" 줄이 따로 나옵니다.','쿠팡 편 대본에는 고지 장면이 꼭 한 번 들어갑니다. 빠진 옛 대본에는 "넣기" 단추가 나옵니다.','작은 글씨를 모두 키웠습니다. 휴대폰에서 알림이 "묻기" 단추를 가리지 않습니다.'],
   use:['레퍼런스·분석에서 얼굴 없는 채널의 영상을 고릅니다.','"이 방식으로 만들기"를 누르고 코너를 고릅니다.','제목을 적고 대본을 만듭니다. 옆의 "따라 하는 영상"을 보면서 내 말로 고칩니다.','"찍으러 가기"에서 맨 위 찍는 법 한 줄대로 찍습니다.']},
  {v:'12/05 19:46',add:['레퍼런스 목록이 "얼굴 없는 채널", "얼굴 나오는 채널 · 참고", "누가 나오는지 아직 안 적은 곳" 순서로 나뉘어 보입니다.','"한눈에"에 얼굴 없는 곳 수가 나옵니다.','레퍼런스 찾기는 얼굴이 안 나오는 채널 가운데 평균 조회가 팔로워의 10배 넘는 곳을 먼저 찾습니다.','새 채널 13곳을 넣었습니다(10배 통과 10곳, 미달 3곳). 얼굴이 나오는지 확실하지 않은 2곳은 "아직 안 적은 곳"에 있습니다.','비어 있던 13곳의 "누가 나오나"를 채웠습니다.'],
